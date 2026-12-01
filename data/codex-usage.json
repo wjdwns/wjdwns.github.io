@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T00:00:02+09:00",
+  "generatedAt": "2026-12-01T12:27:03+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-11-26",
-    "activeDays": 98
+    "to": "2026-12-01",
+    "activeDays": 99
   },
   "totals": {
-    "sessions": 76,
-    "requests": 1115,
-    "toolRuns": 11330,
+    "sessions": 77,
+    "requests": 1119,
+    "toolRuns": 11349,
     "patches": 233,
-    "inputTokens": 1574078410,
-    "cachedInputTokens": 1511301504,
-    "outputTokens": 6703152,
-    "reasoningTokens": 1415387,
+    "inputTokens": 1576301871,
+    "cachedInputTokens": 1513427456,
+    "outputTokens": 6733866,
+    "reasoningTokens": 1425090,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9601183107517497
+    "cacheHitRate": 0.9601127067367415
   },
   "daily": [
     {
@@ -803,6 +803,14 @@
       "inputTokens": 23523021,
       "cachedInputTokens": 23116288,
       "outputTokens": 85449
+    },
+    {
+      "date": "2026-12-01",
+      "requests": 4,
+      "toolRuns": 19,
+      "inputTokens": 2223461,
+      "cachedInputTokens": 2125952,
+      "outputTokens": 30714
     }
   ],
   "projects": [
@@ -819,16 +827,16 @@
       "inputTokens": 113136916
     },
     {
+      "name": "기타 실험 · 학습",
+      "requests": 177,
+      "toolRuns": 1467,
+      "inputTokens": 182499310
+    },
+    {
       "name": "Orbit · Ourbit (Flutter)",
       "requests": 174,
       "toolRuns": 2966,
       "inputTokens": 403632934
-    },
-    {
-      "name": "기타 실험 · 학습",
-      "requests": 173,
-      "toolRuns": 1448,
-      "inputTokens": 180275849
     },
     {
       "name": "C++ FPS·TPS 학습",
@@ -877,8 +885,8 @@
     },
     {
       "name": "기타",
-      "turns": 726,
-      "inputTokens": 439497450
+      "turns": 730,
+      "inputTokens": 441720911
     }
   ]
 }
