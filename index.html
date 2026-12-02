@@ -15,10 +15,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" />
-  <link rel="stylesheet" href="css/style.css?v=4de97e40a0" />
-  <link rel="stylesheet" href="css/theme.css?v=4de97e40a0" />
+  <link rel="stylesheet" href="css/style.css?v=d9ee26a625" />
+  <link rel="stylesheet" href="css/theme.css?v=d9ee26a625" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="css/case.css?v=4de97e40a0" />
+  <link rel="stylesheet" href="css/case.css?v=d9ee26a625" />
   <script>
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -110,7 +110,7 @@
       <a class="jump__card" href="#career"><span class="eyebrow">03 · Experience</span><b>경력 · 학력</b><span>앱 · 서버 실무 2년 2개월, 수상과 자격</span><i>→</i></a>
       <a class="jump__card" href="#blog"><span class="eyebrow">04 · Blog</span><b>기술 블로그</b><span>Velog에 정리한 언리얼 · 네트워크 · 게임 수학 글</span><i>→</i></a>
       <a class="jump__card jump__card--dark" href="#ai"><span class="eyebrow">05 · AI skills</span><b>AI 활용능력</b><span>Codex · ChatGPT 역할 분담, 검증 파이프라인, AI 협업 평가 훈련</span><i>→</i></a>
-      <a class="jump__card jump__card--dark" href="#ai-log"><span class="eyebrow">06 · AI log</span><b>AI 사용로그</b><span>Codex 세션 · 요청 · 도구 실행을 집계한 실제 기록</span><i>→</i></a>
+      <a class="jump__card jump__card--dark" href="#ai-log"><span class="eyebrow">06 · AI log</span><b>AI 사용로그</b><span>Codex · Claude · Gemini 세션 · 요청 · 도구 실행을 집계한 실제 기록</span><i>→</i></a>
     </section>
     </div>
 
@@ -222,27 +222,29 @@
         <div class="section__head">
           <p class="eyebrow"><span class="sec-no">06</span>AI usage log</p>
           <h2 id="aiLogTitle">얼마나, 어디에 맡겼는지<br />기록으로 보여드립니다</h2>
-          <p class="section__lead">Codex 로컬 세션 기록을 직접 집계한 실제 수치입니다. 자동 승인 검토 세션은 제외했습니다.</p>
+          <p class="section__lead">Codex · Claude · Gemini 로컬 세션 기록을 직접 집계한 실제 수치입니다. 매일 자정에 자동으로 갱신되며, 자동 승인 검토 세션은 제외했습니다.</p>
         </div>
         <div class="usage" id="usage">
           <div class="usage__head">
             <div>
-              <h3 class="subhead subhead--flush">Codex 사용 요약</h3>
+              <h3 class="subhead subhead--flush" id="usageTitle">Codex 사용 요약</h3>
               <p class="subhead__lead" id="usageMeta"></p>
             </div>
           </div>
+          <div class="chips usage__switch" id="usageSwitch" role="group" aria-label="AI 도구 선택"></div>
           <div class="kpis" id="usageKpis"></div>
           <div class="activity" id="usageActivity"></div>
+          <div class="toolshare" id="toolShare" hidden></div>
 
           <div class="usage__charts">
             <figure class="panel">
               <figcaption>
-                <strong>프로젝트별 Codex 작업 요청</strong>
+                <strong id="jobTitle">프로젝트별 Codex 작업 요청</strong>
                 <span>어디에 AI를 가장 많이 맡겼나 · 단위: 건</span>
               </figcaption>
               <ul class="hbars" id="jobBars"></ul>
             </figure>
-            <figure class="panel">
+            <figure class="panel" id="stagePanel">
               <figcaption>
                 <strong>작업 단계별 입력 토큰</strong>
                 <span id="stageNote"></span>
@@ -254,7 +256,7 @@
 
           <figure class="panel daily" id="dailyPanel" hidden>
             <figcaption>
-              <strong>최근 30일 Codex 작업 요청</strong>
+              <strong id="dailyTitle">최근 30일 Codex 작업 요청</strong>
               <span>날짜별 요청 수 · 막대에 마우스를 올리면 도구 실행과 토큰이 보입니다</span>
             </figcaption>
             <div class="cols" id="dailyCols" role="img"></div>
@@ -334,13 +336,14 @@
 
   <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
-  <script src="js/data.js?v=4de97e40a0"></script>
-  <script src="js/details.js?v=4de97e40a0"></script>
-  <script src="js/code.js?v=4de97e40a0"></script>
-  <script src="js/main.js?v=4de97e40a0"></script>
-  <script src="js/blog.js?v=4de97e40a0"></script>
-  <script src="js/home.js?v=4de97e40a0"></script>
-  <script src="js/ai-page.js?v=4de97e40a0"></script>
-  <script src="js/analytics.js?v=4de97e40a0"></script>
+  <script src="js/data.js?v=d9ee26a625"></script>
+  <script src="js/details.js?v=d9ee26a625"></script>
+  <script src="js/code.js?v=d9ee26a625"></script>
+  <script src="js/main.js?v=d9ee26a625"></script>
+  <script src="js/blog.js?v=d9ee26a625"></script>
+  <script src="js/home.js?v=d9ee26a625"></script>
+  <script src="js/ai-usage.js?v=d9ee26a625"></script>
+  <script src="js/ai-page.js?v=d9ee26a625"></script>
+  <script src="js/analytics.js?v=d9ee26a625"></script>
 </body>
 </html>

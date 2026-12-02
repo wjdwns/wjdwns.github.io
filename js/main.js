@@ -623,8 +623,11 @@ function applyCodexUsage(J) {
   if (ins[1]) { ins[1].big = `${Math.round(T.cacheHitRate * 100)}%`; ins[1].body = `입력 토큰의 약 ${Math.round(T.cacheHitRate * 100)}%가 캐시에서 재사용됐습니다. 프로젝트 문서와 코드 맥락을 한 세션에 쌓아 두고 긴 작업을 이어갑니다.`; }
 }
 
-fetch("data/codex-usage.json", { cache: "no-store" })
-  .then((r) => (r.ok ? r.json() : Promise.reject()))
-  .then((J) => { try { if (J?.schemaVersion === 1) applyCodexUsage(J); } catch (e) { console.warn("codex-usage.json 적용 실패", e); } })
-  .catch(() => {})
+const loadJson = (url) => fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject()));
+Promise.allSettled([loadJson("data/codex-usage.json"), loadJson("data/ai-usage.json")])
+  .then(([codex, all]) => {
+    try { if (codex.value?.schemaVersion === 1) applyCodexUsage(codex.value); } catch (e) { console.warn("codex-usage.json 적용 실패", e); }
+    // Codex · Claude · Gemini 통합 사용량 — js/ai-usage.js가 사용로그 탭에 그립니다.
+    if (all.value?.schemaVersion === 1) window.PORTFOLIO.ai.usageAll = all.value;
+  })
   .finally(renderPortfolio);

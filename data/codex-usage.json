@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:55:34+09:00",
+  "generatedAt": "2026-12-02T22:56:07+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-01",
-    "activeDays": 99
+    "to": "2026-12-02",
+    "activeDays": 100
   },
   "totals": {
-    "sessions": 77,
-    "requests": 1119,
-    "toolRuns": 11349,
+    "sessions": 80,
+    "requests": 1128,
+    "toolRuns": 11434,
     "patches": 233,
-    "inputTokens": 1576301871,
-    "cachedInputTokens": 1513427456,
-    "outputTokens": 6733866,
-    "reasoningTokens": 1425090,
+    "inputTokens": 1585590010,
+    "cachedInputTokens": 1522315008,
+    "outputTokens": 6803881,
+    "reasoningTokens": 1434438,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9601127067367415
+    "cacheHitRate": 0.9600937180475803
   },
   "daily": [
     {
@@ -811,6 +811,14 @@
       "inputTokens": 2223461,
       "cachedInputTokens": 2125952,
       "outputTokens": 30714
+    },
+    {
+      "date": "2026-12-02",
+      "requests": 9,
+      "toolRuns": 85,
+      "inputTokens": 9288139,
+      "cachedInputTokens": 8887552,
+      "outputTokens": 70015
     }
   ],
   "projects": [
@@ -822,15 +830,15 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 273,
-      "toolRuns": 613,
-      "inputTokens": 113136916
+      "requests": 280,
+      "toolRuns": 633,
+      "inputTokens": 114874546
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 177,
-      "toolRuns": 1467,
-      "inputTokens": 182499310
+      "requests": 179,
+      "toolRuns": 1532,
+      "inputTokens": 190049819
     },
     {
       "name": "Orbit · Ourbit (Flutter)",
@@ -860,18 +868,18 @@
   "stages": [
     {
       "name": "조사",
-      "turns": 19,
-      "inputTokens": 3718440
+      "turns": 20,
+      "inputTokens": 3810162
     },
     {
       "name": "설계",
-      "turns": 68,
-      "inputTokens": 78656516
+      "turns": 69,
+      "inputTokens": 83285900
     },
     {
       "name": "구현·제작",
-      "turns": 104,
-      "inputTokens": 214434500
+      "turns": 105,
+      "inputTokens": 217355625
     },
     {
       "name": "검증",
@@ -885,8 +893,8 @@
     },
     {
       "name": "기타",
-      "turns": 730,
-      "inputTokens": 441720911
+      "turns": 736,
+      "inputTokens": 443366819
     }
   ]
 }

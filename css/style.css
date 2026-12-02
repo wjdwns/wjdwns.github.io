@@ -24,6 +24,7 @@
   --chart-grid: var(--line);
   /* 차트 색: 라이트 표면용 검증 팔레트 */
   --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --tool-codex: var(--s3); --tool-claude: var(--s2); --tool-gemini: var(--s1);
   --bar: #2a78d6;
   --radius: 18px;
   --radius-sm: 12px;
@@ -381,6 +382,21 @@ button { font: inherit; color: inherit; }
 .hbar:hover .hbar__fill { filter: brightness(1.15); }
 
 .daily { margin-top: 12px; }
+.usage__switch { margin: 14px 0 12px; }
+.chip--tool { display: inline-flex; align-items: center; gap: 6px; }
+.chip--tool i { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.toolshare { margin-top: 8px; padding: 16px 18px; background: var(--ai-surface-2); border-radius: var(--radius-sm); }
+.toolshare__bar { display: flex; gap: 2px; height: 12px; border-radius: 6px; overflow: hidden; }
+.toolshare__bar span { min-width: 3px; }
+.toolshare__legend { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px 16px; margin-top: 12px; }
+.toolshare__legend li { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; font-size: 13px; }
+.toolshare__legend i { width: 10px; height: 10px; border-radius: 3px; }
+.toolshare__legend b { font-size: 14px; }
+.toolshare__legend span { grid-column: 2; color: var(--ai-ink); font-variant-numeric: tabular-nums; }
+.toolshare__legend em { grid-column: 2; font-style: normal; font-size: 12px; color: var(--ai-ink-2); }
+.panel.is-muted { opacity: .55; }
+.usage__empty { font-size: 13px; color: var(--ai-ink-2); }
+@media (max-width: 560px) { .toolshare__legend { grid-template-columns: 1fr; } }
 .cols { display: flex; align-items: flex-end; gap: 3px; height: 140px; border-bottom: 1px solid var(--chart-grid); }
 .col { flex: 1 1 0; height: 100%; display: flex; align-items: flex-end; cursor: default; }
 .col i { display: block; width: 100%; height: var(--h); min-height: 2px; background: var(--bar); border-radius: 4px 4px 0 0; }

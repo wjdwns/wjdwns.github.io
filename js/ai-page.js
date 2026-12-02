@@ -29,7 +29,12 @@
         desc: pipe.map((p) => p.step).join(" → "),
         go: "ai-s2", goLabel: "작업 방식 보기",
       },
-      req && {
+      A.usageAll ? {
+        big: `${nf.format(A.usageAll.totals.requests)}건`,
+        label: "AI 작업 요청 (실제 기록)",
+        desc: `${A.usageAll.tools.map((t) => `${t.name} ${nf.format(t.totals.requests)}`).join(" · ")} · 도구 실행 ${nf.format(A.usageAll.totals.toolRuns)}회`,
+        href: "#ai-log", goLabel: "사용로그 보기",
+      } : req && {
         big: `${nf.format(req.value)}건`,
         label: "Codex 작업 요청 (실제 기록)",
         desc: `${tools ? `도구 실행 ${nf.format(tools.value)}회 · ` : ""}${U.period || ""}`,

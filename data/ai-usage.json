@@ -1,0 +1,1693 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T22:56:09+09:00",
+  "source": "local-ai-sessions",
+  "range": {
+    "from": "2026-03-28",
+    "to": "2026-12-02",
+    "activeDays": 142
+  },
+  "totals": {
+    "sessions": 187,
+    "requests": 2060,
+    "toolRuns": 24973,
+    "patches": 3263,
+    "inputTokens": 4005812792,
+    "cachedInputTokens": 3773033508,
+    "outputTokens": 17054820,
+    "reasoningTokens": 2666336,
+    "cacheHitRate": 0.9418896248809023
+  },
+  "tools": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "detail": "Codex CLI · 앱",
+      "range": {
+        "from": "2026-06-18",
+        "to": "2026-12-02",
+        "activeDays": 100
+      },
+      "totals": {
+        "sessions": 80,
+        "requests": 1128,
+        "toolRuns": 11434,
+        "patches": 233,
+        "inputTokens": 1585590010,
+        "cachedInputTokens": 1522315008,
+        "outputTokens": 6803881,
+        "reasoningTokens": 1434438,
+        "cacheHitRate": 0.9600937180475803
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "detail": "Claude Code",
+      "range": {
+        "from": "2026-11-05",
+        "to": "2026-12-02",
+        "activeDays": 22
+      },
+      "totals": {
+        "sessions": 26,
+        "requests": 345,
+        "toolRuns": 4275,
+        "patches": 844,
+        "inputTokens": 1313295279,
+        "cachedInputTokens": 1290635874,
+        "outputTokens": 4028714,
+        "reasoningTokens": 913121,
+        "cacheHitRate": 0.982746146002098
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "detail": "Gemini CLI · Antigravity",
+      "range": {
+        "from": "2026-03-28",
+        "to": "2026-12-02",
+        "activeDays": 66
+      },
+      "totals": {
+        "sessions": 81,
+        "requests": 587,
+        "toolRuns": 9264,
+        "patches": 2186,
+        "inputTokens": 1106927503,
+        "cachedInputTokens": 960082626,
+        "outputTokens": 6222225,
+        "reasoningTokens": 318777,
+        "cacheHitRate": 0.8673401134202372
+      }
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-03-28",
+      "gemini": {
+        "requests": 9,
+        "toolRuns": 57,
+        "inputTokens": 3075308,
+        "outputTokens": 39078
+      }
+    },
+    {
+      "date": "2026-04-04",
+      "gemini": {
+        "requests": 7,
+        "toolRuns": 28,
+        "inputTokens": 735704,
+        "outputTokens": 22553
+      }
+    },
+    {
+      "date": "2026-04-05",
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 2,
+        "inputTokens": 31683,
+        "outputTokens": 1537
+      }
+    },
+    {
+      "date": "2026-04-07",
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 17,
+        "inputTokens": 300836,
+        "outputTokens": 16199
+      }
+    },
+    {
+      "date": "2026-04-15",
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 29,
+        "inputTokens": 567859,
+        "outputTokens": 23407
+      }
+    },
+    {
+      "date": "2026-04-16",
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 2,
+        "inputTokens": 38197,
+        "outputTokens": 1892
+      }
+    },
+    {
+      "date": "2026-04-17",
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 11,
+        "inputTokens": 584536,
+        "outputTokens": 15667
+      }
+    },
+    {
+      "date": "2026-04-19",
+      "gemini": {
+        "requests": 7,
+        "toolRuns": 143,
+        "inputTokens": 6798110,
+        "outputTokens": 35113
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "gemini": {
+        "requests": 6,
+        "toolRuns": 2,
+        "inputTokens": 102986,
+        "outputTokens": 7426
+      }
+    },
+    {
+      "date": "2026-04-22",
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 40,
+        "inputTokens": 2848744,
+        "outputTokens": 37540
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 21,
+        "inputTokens": 1351640,
+        "outputTokens": 22551
+      }
+    },
+    {
+      "date": "2026-04-25",
+      "gemini": {
+        "requests": 8,
+        "toolRuns": 31,
+        "inputTokens": 1301388,
+        "outputTokens": 19297
+      }
+    },
+    {
+      "date": "2026-04-26",
+      "gemini": {
+        "requests": 17,
+        "toolRuns": 73,
+        "inputTokens": 4912717,
+        "outputTokens": 62888
+      }
+    },
+    {
+      "date": "2026-04-27",
+      "gemini": {
+        "requests": 6,
+        "toolRuns": 65,
+        "inputTokens": 3649847,
+        "outputTokens": 19777
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 1,
+        "inputTokens": 37614,
+        "outputTokens": 2090
+      }
+    },
+    {
+      "date": "2026-05-03",
+      "gemini": {
+        "requests": 13,
+        "toolRuns": 104,
+        "inputTokens": 4409500,
+        "outputTokens": 43593
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 40,
+        "inputTokens": 3482936,
+        "outputTokens": 29021
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "gemini": {
+        "requests": 20,
+        "toolRuns": 97,
+        "inputTokens": 2106450,
+        "outputTokens": 46932
+      }
+    },
+    {
+      "date": "2026-05-06",
+      "gemini": {
+        "requests": 6,
+        "toolRuns": 72,
+        "inputTokens": 4924987,
+        "outputTokens": 47298
+      }
+    },
+    {
+      "date": "2026-05-07",
+      "gemini": {
+        "requests": 5,
+        "toolRuns": 41,
+        "inputTokens": 1162437,
+        "outputTokens": 27975
+      }
+    },
+    {
+      "date": "2026-05-10",
+      "gemini": {
+        "requests": 25,
+        "toolRuns": 155,
+        "inputTokens": 7624295,
+        "outputTokens": 93883
+      }
+    },
+    {
+      "date": "2026-05-11",
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 12,
+        "inputTokens": 265710,
+        "outputTokens": 3256
+      }
+    },
+    {
+      "date": "2026-05-12",
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 0,
+        "inputTokens": 21213,
+        "outputTokens": 641
+      }
+    },
+    {
+      "date": "2026-05-20",
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 4,
+        "inputTokens": 220509,
+        "outputTokens": 7317
+      }
+    },
+    {
+      "date": "2026-05-31",
+      "gemini": {
+        "requests": 5,
+        "toolRuns": 43,
+        "inputTokens": 3731893,
+        "outputTokens": 60586
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "gemini": {
+        "requests": 75,
+        "toolRuns": 158,
+        "inputTokens": 15682223,
+        "outputTokens": 123360
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "gemini": {
+        "requests": 0,
+        "toolRuns": 7,
+        "inputTokens": 1070146,
+        "outputTokens": 3226
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 109,
+        "inputTokens": 4862959,
+        "outputTokens": 35667
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 0,
+        "inputTokens": 56437,
+        "outputTokens": 6482
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 23,
+        "inputTokens": 312348,
+        "outputTokens": 3029
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "codex": {
+        "requests": 3,
+        "toolRuns": 26,
+        "inputTokens": 1223661,
+        "outputTokens": 10774
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 41,
+        "inputTokens": 3568057,
+        "outputTokens": 39892
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "gemini": {
+        "requests": 7,
+        "toolRuns": 38,
+        "inputTokens": 2352388,
+        "outputTokens": 35940
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "gemini": {
+        "requests": 20,
+        "toolRuns": 112,
+        "inputTokens": 6771009,
+        "outputTokens": 130032
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 196,
+        "inputTokens": 13774371,
+        "outputTokens": 74154
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 34,
+        "inputTokens": 1945695,
+        "outputTokens": 48765
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 95,
+        "inputTokens": 7141482,
+        "outputTokens": 32121
+      },
+      "gemini": {
+        "requests": 5,
+        "toolRuns": 59,
+        "inputTokens": 7691426,
+        "outputTokens": 64370
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "codex": {
+        "requests": 16,
+        "toolRuns": 101,
+        "inputTokens": 6802518,
+        "outputTokens": 31778
+      }
+    },
+    {
+      "date": "2026-06-29",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 108,
+        "inputTokens": 9883145,
+        "outputTokens": 43683
+      }
+    },
+    {
+      "date": "2026-06-30",
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 40,
+        "inputTokens": 2990907,
+        "outputTokens": 42917
+      }
+    },
+    {
+      "date": "2026-07-04",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 177,
+        "inputTokens": 14605208,
+        "outputTokens": 47705
+      }
+    },
+    {
+      "date": "2026-07-05",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 172,
+        "inputTokens": 9841462,
+        "outputTokens": 38353
+      },
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 40,
+        "inputTokens": 3251424,
+        "outputTokens": 48804
+      }
+    },
+    {
+      "date": "2026-07-10",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 91,
+        "inputTokens": 2501618,
+        "outputTokens": 31473
+      }
+    },
+    {
+      "date": "2026-07-13",
+      "codex": {
+        "requests": 74,
+        "toolRuns": 306,
+        "inputTokens": 44997439,
+        "outputTokens": 271912
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 0,
+        "inputTokens": 139000,
+        "outputTokens": 4004
+      }
+    },
+    {
+      "date": "2026-07-16",
+      "codex": {
+        "requests": 13,
+        "toolRuns": 83,
+        "inputTokens": 10194541,
+        "outputTokens": 42716
+      }
+    },
+    {
+      "date": "2026-07-19",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 0,
+        "inputTokens": 175651,
+        "outputTokens": 2726
+      }
+    },
+    {
+      "date": "2026-07-20",
+      "codex": {
+        "requests": 30,
+        "toolRuns": 11,
+        "inputTokens": 5685215,
+        "outputTokens": 39652
+      }
+    },
+    {
+      "date": "2026-07-21",
+      "codex": {
+        "requests": 17,
+        "toolRuns": 30,
+        "inputTokens": 4790658,
+        "outputTokens": 38106
+      }
+    },
+    {
+      "date": "2026-07-23",
+      "codex": {
+        "requests": 39,
+        "toolRuns": 3,
+        "inputTokens": 6200051,
+        "outputTokens": 38591
+      }
+    },
+    {
+      "date": "2026-07-24",
+      "codex": {
+        "requests": 13,
+        "toolRuns": 30,
+        "inputTokens": 3520729,
+        "outputTokens": 43942
+      }
+    },
+    {
+      "date": "2026-07-25",
+      "codex": {
+        "requests": 3,
+        "toolRuns": 25,
+        "inputTokens": 1415697,
+        "outputTokens": 24626
+      }
+    },
+    {
+      "date": "2026-07-27",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 2,
+        "inputTokens": 1284751,
+        "outputTokens": 4802
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "codex": {
+        "requests": 6,
+        "toolRuns": 40,
+        "inputTokens": 2372196,
+        "outputTokens": 35111
+      },
+      "gemini": {
+        "requests": 11,
+        "toolRuns": 132,
+        "inputTokens": 12976586,
+        "outputTokens": 149316
+      }
+    },
+    {
+      "date": "2026-07-30",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 8,
+        "inputTokens": 832954,
+        "outputTokens": 2361
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "codex": {
+        "requests": 20,
+        "toolRuns": 143,
+        "inputTokens": 15953693,
+        "outputTokens": 93946
+      }
+    },
+    {
+      "date": "2026-08-02",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 339,
+        "inputTokens": 47023941,
+        "outputTokens": 204451
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "codex": {
+        "requests": 31,
+        "toolRuns": 307,
+        "inputTokens": 41348970,
+        "outputTokens": 175227
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 17,
+        "inputTokens": 1797744,
+        "outputTokens": 9202
+      }
+    },
+    {
+      "date": "2026-08-04",
+      "codex": {
+        "requests": 8,
+        "toolRuns": 23,
+        "inputTokens": 4567902,
+        "outputTokens": 29976
+      },
+      "gemini": {
+        "requests": 14,
+        "toolRuns": 68,
+        "inputTokens": 15151541,
+        "outputTokens": 97132
+      }
+    },
+    {
+      "date": "2026-08-05",
+      "gemini": {
+        "requests": 21,
+        "toolRuns": 133,
+        "inputTokens": 29639180,
+        "outputTokens": 93521
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 0,
+        "inputTokens": 158883,
+        "outputTokens": 2415
+      },
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 28,
+        "inputTokens": 6905638,
+        "outputTokens": 15335
+      }
+    },
+    {
+      "date": "2026-08-07",
+      "gemini": {
+        "requests": 23,
+        "toolRuns": 173,
+        "inputTokens": 36088779,
+        "outputTokens": 83966
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 33,
+        "inputTokens": 7460563,
+        "outputTokens": 25053
+      },
+      "gemini": {
+        "requests": 15,
+        "toolRuns": 116,
+        "inputTokens": 26142002,
+        "outputTokens": 68825
+      }
+    },
+    {
+      "date": "2026-08-09",
+      "codex": {
+        "requests": 15,
+        "toolRuns": 191,
+        "inputTokens": 26235497,
+        "outputTokens": 134260
+      }
+    },
+    {
+      "date": "2026-08-10",
+      "codex": {
+        "requests": 21,
+        "toolRuns": 423,
+        "inputTokens": 61973304,
+        "outputTokens": 304766
+      }
+    },
+    {
+      "date": "2026-08-12",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 129,
+        "inputTokens": 17985207,
+        "outputTokens": 82571
+      }
+    },
+    {
+      "date": "2026-08-13",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 272,
+        "inputTokens": 40808704,
+        "outputTokens": 160872
+      }
+    },
+    {
+      "date": "2026-08-14",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 50,
+        "inputTokens": 3543670,
+        "outputTokens": 54486
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 8,
+        "inputTokens": 1259313,
+        "outputTokens": 21773
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "codex": {
+        "requests": 42,
+        "toolRuns": 70,
+        "inputTokens": 11751189,
+        "outputTokens": 71464
+      }
+    },
+    {
+      "date": "2026-08-18",
+      "codex": {
+        "requests": 41,
+        "toolRuns": 16,
+        "inputTokens": 7165117,
+        "outputTokens": 30491
+      }
+    },
+    {
+      "date": "2026-08-19",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 9,
+        "inputTokens": 2385212,
+        "outputTokens": 16197
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "codex": {
+        "requests": 13,
+        "toolRuns": 8,
+        "inputTokens": 3583728,
+        "outputTokens": 28081
+      }
+    },
+    {
+      "date": "2026-09-03",
+      "codex": {
+        "requests": 17,
+        "toolRuns": 306,
+        "inputTokens": 46067681,
+        "outputTokens": 220146
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 278,
+        "inputTokens": 39155063,
+        "outputTokens": 148859
+      }
+    },
+    {
+      "date": "2026-09-05",
+      "codex": {
+        "requests": 25,
+        "toolRuns": 128,
+        "inputTokens": 17001530,
+        "outputTokens": 80241
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 157,
+        "inputTokens": 20506359,
+        "outputTokens": 147521
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 48,
+        "inputTokens": 5809027,
+        "outputTokens": 58779
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "codex": {
+        "requests": 13,
+        "toolRuns": 281,
+        "inputTokens": 37179715,
+        "outputTokens": 247061
+      }
+    },
+    {
+      "date": "2026-09-12",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 120,
+        "inputTokens": 15552854,
+        "outputTokens": 56735
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 178,
+        "inputTokens": 24581570,
+        "outputTokens": 99198
+      }
+    },
+    {
+      "date": "2026-09-14",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 148,
+        "inputTokens": 21545890,
+        "outputTokens": 74951
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "codex": {
+        "requests": 8,
+        "toolRuns": 142,
+        "inputTokens": 16210216,
+        "outputTokens": 81044
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "codex": {
+        "requests": 20,
+        "toolRuns": 229,
+        "inputTokens": 28643470,
+        "outputTokens": 92442
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 0,
+        "inputTokens": 281910,
+        "outputTokens": 723
+      },
+      "gemini": {
+        "requests": 21,
+        "toolRuns": 314,
+        "inputTokens": 29826945,
+        "outputTokens": 233266
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "gemini": {
+        "requests": 60,
+        "toolRuns": 1561,
+        "inputTokens": 242052997,
+        "outputTokens": 1046656
+      }
+    },
+    {
+      "date": "2026-09-19",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 0,
+        "inputTokens": 223289,
+        "outputTokens": 1306
+      },
+      "gemini": {
+        "requests": 20,
+        "toolRuns": 679,
+        "inputTokens": 90684846,
+        "outputTokens": 378591
+      }
+    },
+    {
+      "date": "2026-09-20",
+      "gemini": {
+        "requests": 27,
+        "toolRuns": 1525,
+        "inputTokens": 209700713,
+        "outputTokens": 856603
+      }
+    },
+    {
+      "date": "2026-09-21",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 10,
+        "inputTokens": 775450,
+        "outputTokens": 5892
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 214,
+        "inputTokens": 30457128,
+        "outputTokens": 156309
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 117,
+        "inputTokens": 17741037,
+        "outputTokens": 54601
+      },
+      "gemini": {
+        "requests": 10,
+        "toolRuns": 207,
+        "inputTokens": 27194195,
+        "outputTokens": 65987
+      }
+    },
+    {
+      "date": "2026-09-23",
+      "codex": {
+        "requests": 20,
+        "toolRuns": 366,
+        "inputTokens": 53182897,
+        "outputTokens": 172158
+      }
+    },
+    {
+      "date": "2026-09-24",
+      "codex": {
+        "requests": 7,
+        "toolRuns": 137,
+        "inputTokens": 16407767,
+        "outputTokens": 48983
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "codex": {
+        "requests": 7,
+        "toolRuns": 125,
+        "inputTokens": 15251255,
+        "outputTokens": 36301
+      },
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 27,
+        "inputTokens": 3638979,
+        "outputTokens": 11171
+      }
+    },
+    {
+      "date": "2026-09-26",
+      "gemini": {
+        "requests": 7,
+        "toolRuns": 149,
+        "inputTokens": 18061744,
+        "outputTokens": 100534
+      }
+    },
+    {
+      "date": "2026-09-27",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 71,
+        "inputTokens": 10114156,
+        "outputTokens": 24648
+      },
+      "gemini": {
+        "requests": 6,
+        "toolRuns": 160,
+        "inputTokens": 40380789,
+        "outputTokens": 91059
+      }
+    },
+    {
+      "date": "2026-09-28",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 130,
+        "inputTokens": 21193941,
+        "outputTokens": 33707
+      }
+    },
+    {
+      "date": "2026-09-30",
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 120,
+        "inputTokens": 12348198,
+        "outputTokens": 45985
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 118,
+        "inputTokens": 15209171,
+        "outputTokens": 46963
+      },
+      "gemini": {
+        "requests": 6,
+        "toolRuns": 144,
+        "inputTokens": 26824142,
+        "outputTokens": 59050
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 352,
+        "inputTokens": 50656674,
+        "outputTokens": 153727
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 78,
+        "inputTokens": 9560202,
+        "outputTokens": 22233
+      }
+    },
+    {
+      "date": "2026-10-03",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 62,
+        "inputTokens": 9531595,
+        "outputTokens": 55337
+      }
+    },
+    {
+      "date": "2026-10-04",
+      "codex": {
+        "requests": 8,
+        "toolRuns": 156,
+        "inputTokens": 22552639,
+        "outputTokens": 142667
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "codex": {
+        "requests": 15,
+        "toolRuns": 243,
+        "inputTokens": 31770406,
+        "outputTokens": 103473
+      },
+      "gemini": {
+        "requests": 1,
+        "toolRuns": 31,
+        "inputTokens": 4999721,
+        "outputTokens": 4945
+      }
+    },
+    {
+      "date": "2026-10-06",
+      "codex": {
+        "requests": 28,
+        "toolRuns": 55,
+        "inputTokens": 8039316,
+        "outputTokens": 40247
+      }
+    },
+    {
+      "date": "2026-10-07",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 69,
+        "inputTokens": 14222078,
+        "outputTokens": 30335
+      }
+    },
+    {
+      "date": "2026-10-08",
+      "codex": {
+        "requests": 21,
+        "toolRuns": 108,
+        "inputTokens": 14986433,
+        "outputTokens": 108484
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "codex": {
+        "requests": 31,
+        "toolRuns": 277,
+        "inputTokens": 41631576,
+        "outputTokens": 195520
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 44,
+        "inputTokens": 8358921,
+        "outputTokens": 25103
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "codex": {
+        "requests": 6,
+        "toolRuns": 88,
+        "inputTokens": 12645509,
+        "outputTokens": 90857
+      }
+    },
+    {
+      "date": "2026-10-12",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 125,
+        "inputTokens": 16915321,
+        "outputTokens": 74788
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 63,
+        "inputTokens": 8197990,
+        "outputTokens": 22318
+      }
+    },
+    {
+      "date": "2026-10-14",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 62,
+        "inputTokens": 9786709,
+        "outputTokens": 24624
+      }
+    },
+    {
+      "date": "2026-10-18",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 33,
+        "inputTokens": 4108438,
+        "outputTokens": 48144
+      }
+    },
+    {
+      "date": "2026-10-19",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 66,
+        "inputTokens": 8913492,
+        "outputTokens": 131077
+      },
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 448,
+        "inputTokens": 40909634,
+        "outputTokens": 582285
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 234,
+        "inputTokens": 32864123,
+        "outputTokens": 71190
+      },
+      "gemini": {
+        "requests": 0,
+        "toolRuns": 5,
+        "inputTokens": 332416,
+        "outputTokens": 2149
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 1,
+        "inputTokens": 392768,
+        "outputTokens": 2802
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 174,
+        "inputTokens": 23995632,
+        "outputTokens": 51639
+      },
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 41,
+        "inputTokens": 1784147,
+        "outputTokens": 47502
+      }
+    },
+    {
+      "date": "2026-10-29",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 203,
+        "inputTokens": 30927026,
+        "outputTokens": 55932
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "codex": {
+        "requests": 8,
+        "toolRuns": 188,
+        "inputTokens": 27749254,
+        "outputTokens": 51645
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 78,
+        "inputTokens": 9947040,
+        "outputTokens": 20344
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 142,
+        "inputTokens": 19229648,
+        "outputTokens": 21846
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "codex": {
+        "requests": 15,
+        "toolRuns": 485,
+        "inputTokens": 119487578,
+        "outputTokens": 98119
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 71,
+        "inputTokens": 4149795,
+        "outputTokens": 65977
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 21,
+        "inputTokens": 4042047,
+        "outputTokens": 4396
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "codex": {
+        "requests": 6,
+        "toolRuns": 86,
+        "inputTokens": 13066218,
+        "outputTokens": 69394
+      },
+      "claude": {
+        "requests": 18,
+        "toolRuns": 379,
+        "inputTokens": 89480691,
+        "outputTokens": 288711
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "codex": {
+        "requests": 12,
+        "toolRuns": 48,
+        "inputTokens": 4074149,
+        "outputTokens": 15811
+      },
+      "claude": {
+        "requests": 4,
+        "toolRuns": 63,
+        "inputTokens": 25301395,
+        "outputTokens": 40004
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 100,
+        "inputTokens": 33977766,
+        "outputTokens": 24026
+      },
+      "claude": {
+        "requests": 5,
+        "toolRuns": 193,
+        "inputTokens": 36057666,
+        "outputTokens": 137237
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 8,
+        "inputTokens": 3791210,
+        "outputTokens": 2126
+      },
+      "claude": {
+        "requests": 8,
+        "toolRuns": 89,
+        "inputTokens": 54401224,
+        "outputTokens": 81953
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "codex": {
+        "requests": 6,
+        "toolRuns": 122,
+        "inputTokens": 12974339,
+        "outputTokens": 122979
+      },
+      "claude": {
+        "requests": 23,
+        "toolRuns": 442,
+        "inputTokens": 150898707,
+        "outputTokens": 401963
+      },
+      "gemini": {
+        "requests": 7,
+        "toolRuns": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 145,
+        "inputTokens": 15178180,
+        "outputTokens": 112900
+      },
+      "claude": {
+        "requests": 17,
+        "toolRuns": 118,
+        "inputTokens": 52024789,
+        "outputTokens": 160988
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "claude": {
+        "requests": 10,
+        "toolRuns": 163,
+        "inputTokens": 15911559,
+        "outputTokens": 81811
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 23,
+        "inputTokens": 1366677,
+        "outputTokens": 43000
+      },
+      "claude": {
+        "requests": 15,
+        "toolRuns": 128,
+        "inputTokens": 18965701,
+        "outputTokens": 158966
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "claude": {
+        "requests": 3,
+        "toolRuns": 25,
+        "inputTokens": 17312787,
+        "outputTokens": 12441
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 0,
+        "inputTokens": 27403,
+        "outputTokens": 41
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 103,
+        "inputTokens": 18506333,
+        "outputTokens": 112910
+      },
+      "claude": {
+        "requests": 13,
+        "toolRuns": 60,
+        "inputTokens": 8069400,
+        "outputTokens": 36085
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "claude": {
+        "requests": 1,
+        "toolRuns": 64,
+        "inputTokens": 8089473,
+        "outputTokens": 55492
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "codex": {
+        "requests": 13,
+        "toolRuns": 42,
+        "inputTokens": 2284244,
+        "outputTokens": 40864
+      },
+      "claude": {
+        "requests": 7,
+        "toolRuns": 31,
+        "inputTokens": 4578478,
+        "outputTokens": 26323
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 80,
+        "inputTokens": 6697518,
+        "outputTokens": 84726
+      },
+      "claude": {
+        "requests": 25,
+        "toolRuns": 200,
+        "inputTokens": 37158525,
+        "outputTokens": 231303
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "codex": {
+        "requests": 16,
+        "toolRuns": 68,
+        "inputTokens": 4638743,
+        "outputTokens": 58883
+      },
+      "claude": {
+        "requests": 11,
+        "toolRuns": 37,
+        "inputTokens": 7695777,
+        "outputTokens": 46227
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 4,
+        "inputTokens": 181398,
+        "outputTokens": 802
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "codex": {
+        "requests": 1,
+        "toolRuns": 15,
+        "inputTokens": 678900,
+        "outputTokens": 6348
+      },
+      "claude": {
+        "requests": 15,
+        "toolRuns": 184,
+        "inputTokens": 26778959,
+        "outputTokens": 120639
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "claude": {
+        "requests": 22,
+        "toolRuns": 126,
+        "inputTokens": 14926152,
+        "outputTokens": 128633
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 233,
+        "inputTokens": 33790706,
+        "outputTokens": 232746
+      },
+      "claude": {
+        "requests": 47,
+        "toolRuns": 726,
+        "inputTokens": 238449566,
+        "outputTokens": 736860
+      },
+      "gemini": {
+        "requests": 8,
+        "toolRuns": 422,
+        "inputTokens": 18961487,
+        "outputTokens": 215120
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "codex": {
+        "requests": 10,
+        "toolRuns": 178,
+        "inputTokens": 23523021,
+        "outputTokens": 85449
+      },
+      "claude": {
+        "requests": 36,
+        "toolRuns": 428,
+        "inputTokens": 164959584,
+        "outputTokens": 486158
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 355,
+        "inputTokens": 35210872,
+        "outputTokens": 158431
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "claude": {
+        "requests": 16,
+        "toolRuns": 282,
+        "inputTokens": 95175892,
+        "outputTokens": 271859
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "claude": {
+        "requests": 7,
+        "toolRuns": 125,
+        "inputTokens": 78149062,
+        "outputTokens": 103733
+      },
+      "gemini": {
+        "requests": 3,
+        "toolRuns": 73,
+        "inputTokens": 2157462,
+        "outputTokens": 57955
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 19,
+        "inputTokens": 2223461,
+        "outputTokens": 30714
+      },
+      "claude": {
+        "requests": 22,
+        "toolRuns": 230,
+        "inputTokens": 90907509,
+        "outputTokens": 226255
+      },
+      "gemini": {
+        "requests": 4,
+        "toolRuns": 25,
+        "inputTokens": 2853375,
+        "outputTokens": 60454
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 85,
+        "inputTokens": 9288139,
+        "outputTokens": 70015
+      },
+      "claude": {
+        "requests": 20,
+        "toolRuns": 182,
+        "inputTokens": 78002383,
+        "outputTokens": 195073
+      },
+      "gemini": {
+        "requests": 9,
+        "toolRuns": 329,
+        "inputTokens": 26442032,
+        "outputTokens": 211320
+      }
+    }
+  ],
+  "projects": [
+    {
+      "name": "기타 실험 · 학습",
+      "requests": 622,
+      "codex": 179,
+      "claude": 278,
+      "gemini": 165
+    },
+    {
+      "name": "NoWayOut (UE5)",
+      "requests": 379,
+      "codex": 288,
+      "claude": 0,
+      "gemini": 91
+    },
+    {
+      "name": "포트폴리오 · 지원서",
+      "requests": 349,
+      "codex": 280,
+      "claude": 67,
+      "gemini": 2
+    },
+    {
+      "name": "Orbit · Ourbit (Flutter)",
+      "requests": 274,
+      "codex": 174,
+      "claude": 0,
+      "gemini": 100
+    },
+    {
+      "name": "InteReal (UE5)",
+      "requests": 210,
+      "codex": 83,
+      "claude": 0,
+      "gemini": 127
+    },
+    {
+      "name": "OverCooked2 (UE5)",
+      "requests": 141,
+      "codex": 39,
+      "claude": 0,
+      "gemini": 102
+    },
+    {
+      "name": "C++ FPS·TPS 학습",
+      "requests": 85,
+      "codex": 85,
+      "claude": 0,
+      "gemini": 0
+    }
+  ]
+}
