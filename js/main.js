@@ -271,6 +271,7 @@ const renderPortfolio = () => {
         <div><div class="tool__name">${esc(t.name)}</div><div class="tool__kind">${esc(t.kind)}</div></div>
       </div>
       <p class="tool__tagline">${esc(t.tagline)}</p>
+      ${(() => { const u = A.usageAll?.tools?.find((x) => x.id === t.usage); return u ? `<a class="tool__usage" href="#ai-log">기록 · 요청 ${nf.format(u.totals.requests)}건 · 도구 실행 ${nf.format(u.totals.toolRuns)}회 · ${esc(u.range.from.slice(0, 7).replace("-", "."))}부터 →</a>` : ""; })()}
       <div class="tool__cols">
         <div><h5>AI에게 맡기는 일</h5><ul>${t.delegate.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
         <div class="keep"><h5>내가 직접 하는 일</h5><ul>${t.keep.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
@@ -623,11 +624,31 @@ function applyCodexUsage(J) {
   if (ins[1]) { ins[1].big = `${Math.round(T.cacheHitRate * 100)}%`; ins[1].body = `입력 토큰의 약 ${Math.round(T.cacheHitRate * 100)}%가 캐시에서 재사용됐습니다. 프로젝트 문서와 코드 맥락을 한 세션에 쌓아 두고 긴 작업을 이어갑니다.`; }
 }
 
+/* Codex · Claude · Gemini 통합 사용량 (data/ai-usage.json): 홈 요약 카드 · AI 활용능력 탭 수치 */
+function applyAiUsage(J) {
+  const P = window.PORTFOLIO;
+  P.ai.usageAll = J;
+  const nf = new Intl.NumberFormat("ko-KR");
+  const T = J.totals;
+  const hero = P.heroStats.find((h) => h.foot);
+  if (hero) {
+    hero.label = "AI 작업 요청";
+    hero.value = nf.format(T.requests);
+    hero.sub = `${J.tools.map((t) => `${t.name} ${nf.format(t.totals.requests)}`).join(" · ")} · 결과는 직접 검증`;
+  }
+  const rate = (x) => Math.round(x * 100) + "%";
+  const cache = P.ai.tokenSaving?.items.find((it) => it.cacheStat);
+  if (cache) {
+    cache.stat = rate(T.cacheHitRate);
+    cache.mine = cache.mine.replace(/기록상 .*$/, `기록상 세 에이전트 입력 토큰의 약 ${rate(T.cacheHitRate)}가 캐시에서 처리됐습니다 (${J.tools.map((t) => `${t.name} ${rate(t.totals.cacheHitRate)}`).join(" · ")}).`);
+  }
+}
+
 const loadJson = (url) => fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject()));
 Promise.allSettled([loadJson("data/codex-usage.json"), loadJson("data/ai-usage.json")])
   .then(([codex, all]) => {
     try { if (codex.value?.schemaVersion === 1) applyCodexUsage(codex.value); } catch (e) { console.warn("codex-usage.json 적용 실패", e); }
     // Codex · Claude · Gemini 통합 사용량 — js/ai-usage.js가 사용로그 탭에 그립니다.
-    if (all.value?.schemaVersion === 1) window.PORTFOLIO.ai.usageAll = all.value;
+    if (all.value?.schemaVersion === 1) { try { applyAiUsage(all.value); } catch (e) { console.warn("ai-usage.json 적용 실패", e); } }
   })
   .finally(renderPortfolio);

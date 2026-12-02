@@ -207,6 +207,8 @@ button { font: inherit; color: inherit; }
 .tool__name { font-size: 22px; font-weight: 800; }
 .tool__kind { font-size: 13px; color: var(--ai-ink-2); }
 .tool__tagline { font-size: 16px; font-weight: 600; }
+.tool__usage { align-self: flex-start; font-size: 12px; font-family: var(--mono); color: var(--ai-ink-2); background: var(--ai-surface-2); border-radius: 999px; padding: 5px 12px; margin-top: -6px; text-decoration: none; }
+.tool__usage:hover { color: var(--ai-ink); }
 .tool__cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
 .tool__cols h5 { margin: 0 0 8px; font-size: 12px; font-family: var(--mono); color: var(--ai-ink-2); font-weight: 600; letter-spacing: 0; }
 .tool__cols li { font-size: 14px; padding: 6px 0 6px 18px; position: relative; color: var(--ai-ink); border-top: 1px solid var(--ai-line); }

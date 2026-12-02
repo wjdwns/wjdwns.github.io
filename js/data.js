@@ -23,7 +23,8 @@ window.PORTFOLIO = {
     { value: "5", unit: "개", label: "UE5 팀 프로젝트", href: "#projects" },
     { value: "1등", unit: "", label: "원티드 협업과정 최우수상", href: "#project-intereal" },
     { value: "2년 2개월", unit: "", label: "앱 · 서버 실무 경력", href: "#career" },
-    { value: "1,094", unit: "건", label: "Codex 작업 요청", sub: "결과는 빌드 · 테스트 · 코드 리뷰로 직접 검증", href: "#ai-log", foot: true },
+    // 값은 data/ai-usage.json이 있으면 Codex · Claude · Gemini 합계로 자동 갱신됩니다(main.js applyAiUsage).
+    { value: "2,064", unit: "건", label: "AI 작업 요청", sub: "Codex · Claude · Gemini · 결과는 빌드 · 테스트 · 코드 리뷰로 직접 검증", href: "#ai-log", foot: true },
   ],
 
   /* 홈 화면: 핵심 역량(근거는 프로젝트 구현 상세로 바로 연결) · 대표 프로젝트 */
@@ -340,7 +341,7 @@ window.PORTFOLIO = {
    * AI 활용
    * ------------------------------------------------------------ */
   ai: {
-    lead: "ChatGPT로 문제를 분석하고 개발 방향을 구체화하며, Codex를 활용한 구현과 검증 과정에서 결과를 반복적으로 개선합니다. 무엇을 만들지는 요청자에게 먼저 묻고 정하며, 첫 번째 답을 최종 결과로 보지 않습니다.",
+    lead: "ChatGPT로 문제를 분석하고 개발 방향을 구체화한 뒤, Codex · Claude Code · Gemini 에이전트에게 실제 저장소에서 구현과 검증을 맡기고 결과를 반복적으로 개선합니다. 작업 성격에 맞춰 도구를 나눠 씁니다. 무엇을 만들지는 요청자에게 먼저 묻고 정하며, 첫 번째 답을 최종 결과로 보지 않습니다.",
     principles: [
       { k: "01", title: "분리해서 맡긴다", body: "AI 전용 Workspace에서 작업하게 해 검증되지 않은 변경이 실제 프로젝트에 닿지 않도록 합니다." },
       { k: "02", title: "근거로 검증한다", body: "빌드 성공, Changelist 단위 diff, Git 기록으로 확인되지 않은 내용은 반영하지 않습니다." },
@@ -356,13 +357,14 @@ window.PORTFOLIO = {
         delegate: [
           "오류 메시지 · 로그 · 엔진 버전을 주고 원인 후보 분석",
           "GAS · Prediction · 서버 권한 등 설계 대안 비교",
-          "Codex에 넘길 작업 지시서 작성 (범위 · 검수 조건 · 재확인 항목)",
+          "에이전트에 넘길 작업 지시서 작성 (범위 · 검수 조건 · 재확인 항목)",
           "기술 문서 · 포트폴리오 구성, 모의 기술 면접",
         ],
         keep: ["대안 중 최종 선택", "요구사항에 맞지 않는 답은 재요청", "외부 공개 문장의 근거 확인"],
       },
       {
         name: "Codex",
+        usage: "codex",
         kind: "프로젝트 작업 · 검증",
         tagline: "실제 저장소에서 읽고, 고치고, 확인하는 단계",
         delegate: [
@@ -374,13 +376,42 @@ window.PORTFOLIO = {
         ],
         keep: ["설계 방향과 클래스 책임 결정", "변경 범위 리뷰 후 반영", "테스트 실행과 커밋은 직접", "완료 보고만으로 완료 판정하지 않기"],
       },
+      {
+        // 근거: ~/.claude/projects 기록 — ProjectJ 155건 · 포트폴리오 68건, 브라우저 도구 호출 약 200회, 계획 갱신 239회
+        name: "Claude",
+        usage: "claude",
+        kind: "Claude Code · 프로토타입 · 도구 제작",
+        tagline: "만든 결과를 브라우저로 직접 열어 확인하는 단계",
+        delegate: [
+          "ProjectJ 프로토타입 구현과 반복 수정",
+          "포트폴리오 사이트 · 사용량 집계기 같은 작업 도구 제작",
+          "AI 협업 평가 모의 응시 환경 제작",
+          "브라우저 자동화로 화면 · 콘솔 오류 확인",
+          "작업 전 단계 계획을 세우고 진행 상황 공유",
+        ],
+        keep: ["무엇을 만들지와 범위 결정", "화면 결과를 직접 보고 승인", "공개 · 배포 여부 결정"],
+      },
+      {
+        // 근거: ~/.gemini 기록 — Gemini CLI · Antigravity, UE5 프로젝트 6개, 패치 2,186회, Gemini CLI 응답의 약 93%가 Flash 모델
+        name: "Gemini",
+        usage: "gemini",
+        kind: "Gemini CLI · Antigravity · 코드 수정",
+        tagline: "범위가 정해진 코드 수정을 빠르게 반복하는 단계",
+        delegate: [
+          "InteReal · OverCooked2 · NoWayOut 등 UE5 프로젝트 코드 읽기 · 수정",
+          "Orbit(Flutter) 앱 기능 수정",
+          "가벼운 Flash 모델로 짧은 수정 · 확인을 빠르게 반복",
+          "웹 검색 · 이미지 생성 같은 보조 작업",
+        ],
+        keep: ["수정 범위와 대상 파일 지정", "에디터에서 직접 빌드 · 플레이 확인", "변경 diff 리뷰 후 반영"],
+      },
     ],
     handoff: {
-      title: "두 도구를 잇는 방식",
-      steps: ["ChatGPT로 원인 분석", "작업 지시서 구체화", "Codex로 수정 · 검증", "결과 확인 후 재지시"],
+      title: "도구를 잇는 방식",
+      steps: ["ChatGPT로 원인 분석", "작업 지시서 구체화", "Codex · Claude · Gemini로 수정 · 검증", "결과 확인 후 재지시"],
       note: "예: NoWayOut 프로젝트에서 ChatGPT로 오류 원인을 검토하고 지시서를 다듬은 뒤, Codex에서 실제 수정과 자동 검수를 진행했습니다.",
     },
-    extraTools: "AI 협업 평가 모의 환경 제작: Claude Code · 3D 모델 초안 생성: Tripo AI · VARCO 3D",
+    extraTools: "3D 모델 초안 생성: Tripo AI · VARCO 3D",
 
     /* 토큰 절약 — 원칙 · 연구 근거([n]은 references 번호) · 내 기록에서 확인된 실천 */
     tokenSaving: {
@@ -395,9 +426,10 @@ window.PORTFOLIO = {
         {
           title: "고정된 맥락은 앞에, 바뀌는 질문은 뒤에",
           research: "프롬프트 앞부분(prefix)이 같아야 캐시가 재사용되고, 캐시된 입력은 최대 95%까지 할인됩니다. 그래서 고정 지시와 참고 자료를 먼저, 바뀌는 내용을 마지막에 두라고 권합니다 [3].",
-          mine: "한 세션에 프로젝트 문서와 코드 맥락을 먼저 쌓고, 이후에는 짧은 후속 요청으로 이어갔습니다. 기록상 Codex 입력 토큰의 약 96%가 캐시에서 처리됐습니다.",
+          mine: "한 세션에 프로젝트 문서와 코드 맥락을 먼저 쌓고, 이후에는 짧은 후속 요청으로 이어갔습니다. 기록상 세 에이전트 입력 토큰의 약 94%가 캐시에서 처리됐습니다 (Codex 96% · Claude 98% · Gemini 87%).",
+          cacheStat: true,
           refs: [3],
-          stat: "96%",
+          stat: "94%",
         },
         {
           title: "긴 지시는 파일로, 대화는 짧게",
