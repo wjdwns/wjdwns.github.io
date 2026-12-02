@@ -87,7 +87,7 @@ window.PORTFOLIO = {
     { group: "Network", items: ["Listen Server", "RPC · Replication", "Local Prediction", "NetSerialize"] },
     { group: "Language", items: ["C++", "Blueprint", "Java", "Kotlin", "Dart"] },
     { group: "Tools", items: ["Git", "GitHub", "Perforce", "Unreal Insights", "Jenkins"] },
-    { group: "AI", items: ["Codex", "ChatGPT"] },
+    { group: "AI", items: ["Codex", "Claude", "Gemini", "ChatGPT"] },
   ],
 
   filters: [

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:00:02+09:00",
+  "generatedAt": "2026-12-03T00:05:31+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-02",
-    "activeDays": 142
+    "to": "2026-12-03",
+    "activeDays": 143
   },
   "totals": {
     "sessions": 187,
     "requests": 2064,
-    "toolRuns": 24995,
-    "patches": 3269,
-    "inputTokens": 4010286857,
-    "cachedInputTokens": 3777484115,
-    "outputTokens": 17073446,
-    "reasoningTokens": 2668709,
-    "cacheHitRate": 0.9419486060969329
+    "toolRuns": 25024,
+    "patches": 3272,
+    "inputTokens": 4015113564,
+    "cachedInputTokens": 3782280186,
+    "outputTokens": 17086139,
+    "reasoningTokens": 2671766,
+    "cacheHitRate": 0.9420107615167819
   },
   "tools": [
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-02",
-        "activeDays": 22
+        "to": "2026-12-03",
+        "activeDays": 23
       },
       "totals": {
         "sessions": 26,
         "requests": 349,
-        "toolRuns": 4297,
-        "patches": 850,
-        "inputTokens": 1317769344,
-        "cachedInputTokens": 1295086481,
-        "outputTokens": 4047340,
-        "reasoningTokens": 915494,
-        "cacheHitRate": 0.9827869246592521
+        "toolRuns": 4326,
+        "patches": 853,
+        "inputTokens": 1322596051,
+        "cachedInputTokens": 1299882552,
+        "outputTokens": 4060033,
+        "reasoningTokens": 918551,
+        "cacheHitRate": 0.9828265788463328
       }
     },
     {
@@ -1636,6 +1636,15 @@
         "toolRuns": 329,
         "inputTokens": 26442032,
         "outputTokens": 211320
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "claude": {
+        "requests": 0,
+        "toolRuns": 29,
+        "inputTokens": 4826707,
+        "outputTokens": 12693
       }
     }
   ],

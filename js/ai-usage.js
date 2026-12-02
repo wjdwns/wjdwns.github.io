@@ -121,20 +121,25 @@
     // main.js가 붙인 Codex 전용 이벤트를 떼기 위해 빈 복제본으로 교체합니다.
     for (const id of ["jobBars", "dailyCols"]) { const el = document.getElementById(id); el.replaceWith(el.cloneNode(false)); }
 
-    $("#jobBars").addEventListener("mousemove", (e) => {
+    const projectTip = (e) => {
       const r = e.target.closest(".hbar"); const d = $("#jobBars")._data; if (!r || !d) return hide();
       const p = d.projects[r.dataset.i];
       const parts = view === "all" ? d.tools.filter((t) => p[t.id]).map((t) => `${esc(t.name)} ${nf.format(p[t.id])}건`).join(" · ") : "";
       show(e, `<b>${esc(p.name)}</b><span>${nf.format(p.value)}건 · ${pct(p.value, d.projTotal)}${parts ? "<br/>" + parts : ""}</span>`);
-    });
-    $("#jobBars").addEventListener("mouseleave", hide);
-    $("#dailyCols").addEventListener("mousemove", (e) => {
+    };
+    const dayTip = (e) => {
       const c = e.target.closest(".col"); const d = $("#dailyCols")._data; if (!c || !d) return hide();
       const day = d.days[c.dataset.i];
       const rows = d.tools.filter((t) => day[t.id]).map((t) => `${esc(t.name)} 요청 ${nf.format(day[t.id].requests)}건 · 도구 ${nf.format(day[t.id].toolRuns)}회`).join("<br/>");
       show(e, `<b>${esc(day.date)}</b><span>${rows}</span>`);
-    });
-    $("#dailyCols").addEventListener("mouseleave", hide);
+    };
+    // 마우스는 올리면, 터치 기기는 탭하면 보입니다. 바깥을 탭하면 닫힙니다.
+    for (const [id, fn] of [["jobBars", projectTip], ["dailyCols", dayTip]]) {
+      $("#" + id).addEventListener("mousemove", fn);
+      $("#" + id).addEventListener("click", fn);
+      $("#" + id).addEventListener("mouseleave", hide);
+    }
+    document.addEventListener("click", (e) => { if (!e.target.closest("#jobBars, #dailyCols")) hide(); });
 
     $("#usageSwitch").addEventListener("click", (e) => {
       const b = e.target.closest("[data-view]"); if (!b) return;
