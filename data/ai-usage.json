@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:19:45+09:00",
+  "generatedAt": "2026-12-02T23:26:52+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -9,14 +9,14 @@
   },
   "totals": {
     "sessions": 187,
-    "requests": 2061,
-    "toolRuns": 24987,
+    "requests": 2062,
+    "toolRuns": 24989,
     "patches": 3268,
-    "inputTokens": 4008166474,
-    "cachedInputTokens": 3775374613,
-    "outputTokens": 17063563,
-    "reasoningTokens": 2668317,
-    "cacheHitRate": 0.941920610705652
+    "inputTokens": 4008735037,
+    "cachedInputTokens": 3775941320,
+    "outputTokens": 17065412,
+    "reasoningTokens": 2668405,
+    "cacheHitRate": 0.9419283851760343
   },
   "tools": [
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 26,
-        "requests": 346,
-        "toolRuns": 4289,
+        "requests": 347,
+        "toolRuns": 4291,
         "patches": 849,
-        "inputTokens": 1315648961,
-        "cachedInputTokens": 1292976979,
-        "outputTokens": 4037457,
-        "reasoningTokens": 915102,
-        "cacheHitRate": 0.9827674534225547
+        "inputTokens": 1316217524,
+        "cachedInputTokens": 1293543686,
+        "outputTokens": 4039306,
+        "reasoningTokens": 915190,
+        "cacheHitRate": 0.9827734872188193
       }
     },
     {
@@ -1626,10 +1626,10 @@
         "outputTokens": 70015
       },
       "claude": {
-        "requests": 21,
-        "toolRuns": 196,
-        "inputTokens": 80356065,
-        "outputTokens": 203816
+        "requests": 22,
+        "toolRuns": 198,
+        "inputTokens": 80924628,
+        "outputTokens": 205665
       },
       "gemini": {
         "requests": 9,
@@ -1656,9 +1656,9 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 350,
+      "requests": 351,
       "codex": 280,
-      "claude": 68,
+      "claude": 69,
       "gemini": 2
     },
     {
@@ -1676,7 +1676,7 @@
       "gemini": 127
     },
     {
-      "name": "ProjectJ (Web)",
+      "name": "ProjectJ (UE5)",
       "requests": 177,
       "codex": 0,
       "claude": 155,
