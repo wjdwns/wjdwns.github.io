@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:27:48+09:00",
+  "generatedAt": "2026-12-03T00:00:02+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -9,14 +9,14 @@
   },
   "totals": {
     "sessions": 187,
-    "requests": 2063,
-    "toolRuns": 24991,
-    "patches": 3268,
-    "inputTokens": 4009309944,
-    "cachedInputTokens": 3776515054,
-    "outputTokens": 17066322,
-    "reasoningTokens": 2668434,
-    "cacheHitRate": 0.9419364196703272
+    "requests": 2064,
+    "toolRuns": 24995,
+    "patches": 3269,
+    "inputTokens": 4010286857,
+    "cachedInputTokens": 3777484115,
+    "outputTokens": 17073446,
+    "reasoningTokens": 2668709,
+    "cacheHitRate": 0.9419486060969329
   },
   "tools": [
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 26,
-        "requests": 348,
-        "toolRuns": 4293,
-        "patches": 849,
-        "inputTokens": 1316792431,
-        "cachedInputTokens": 1294117420,
-        "outputTokens": 4040216,
-        "reasoningTokens": 915219,
-        "cacheHitRate": 0.9827801174534546
+        "requests": 349,
+        "toolRuns": 4297,
+        "patches": 850,
+        "inputTokens": 1317769344,
+        "cachedInputTokens": 1295086481,
+        "outputTokens": 4047340,
+        "reasoningTokens": 915494,
+        "cacheHitRate": 0.9827869246592521
       }
     },
     {
@@ -1626,10 +1626,10 @@
         "outputTokens": 70015
       },
       "claude": {
-        "requests": 23,
-        "toolRuns": 200,
-        "inputTokens": 81499535,
-        "outputTokens": 206575
+        "requests": 24,
+        "toolRuns": 204,
+        "inputTokens": 82476448,
+        "outputTokens": 213699
       },
       "gemini": {
         "requests": 9,
@@ -1656,9 +1656,9 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 352,
+      "requests": 353,
       "codex": 280,
-      "claude": 70,
+      "claude": 71,
       "gemini": 2
     },
     {
