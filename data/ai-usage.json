@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T22:56:09+09:00",
+  "generatedAt": "2026-12-02T22:56:50+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -10,13 +10,13 @@
   "totals": {
     "sessions": 187,
     "requests": 2060,
-    "toolRuns": 24973,
+    "toolRuns": 24974,
     "patches": 3263,
-    "inputTokens": 4005812792,
-    "cachedInputTokens": 3773033508,
-    "outputTokens": 17054820,
-    "reasoningTokens": 2666336,
-    "cacheHitRate": 0.9418896248809023
+    "inputTokens": 4005987757,
+    "cachedInputTokens": 3773207205,
+    "outputTokens": 17055138,
+    "reasoningTokens": 2666418,
+    "cacheHitRate": 0.941891846375905
   },
   "tools": [
     {
@@ -52,13 +52,13 @@
       "totals": {
         "sessions": 26,
         "requests": 345,
-        "toolRuns": 4275,
+        "toolRuns": 4276,
         "patches": 844,
-        "inputTokens": 1313295279,
-        "cachedInputTokens": 1290635874,
-        "outputTokens": 4028714,
-        "reasoningTokens": 913121,
-        "cacheHitRate": 0.982746146002098
+        "inputTokens": 1313470244,
+        "cachedInputTokens": 1290809571,
+        "outputTokens": 4029032,
+        "reasoningTokens": 913203,
+        "cacheHitRate": 0.9827474789752451
       }
     },
     {
@@ -1627,9 +1627,9 @@
       },
       "claude": {
         "requests": 20,
-        "toolRuns": 182,
-        "inputTokens": 78002383,
-        "outputTokens": 195073
+        "toolRuns": 183,
+        "inputTokens": 78177348,
+        "outputTokens": 195391
       },
       "gemini": {
         "requests": 9,
