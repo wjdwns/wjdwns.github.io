@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T23:26:52+09:00",
+  "generatedAt": "2026-12-02T23:27:48+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -9,14 +9,14 @@
   },
   "totals": {
     "sessions": 187,
-    "requests": 2062,
-    "toolRuns": 24989,
+    "requests": 2063,
+    "toolRuns": 24991,
     "patches": 3268,
-    "inputTokens": 4008735037,
-    "cachedInputTokens": 3775941320,
-    "outputTokens": 17065412,
-    "reasoningTokens": 2668405,
-    "cacheHitRate": 0.9419283851760343
+    "inputTokens": 4009309944,
+    "cachedInputTokens": 3776515054,
+    "outputTokens": 17066322,
+    "reasoningTokens": 2668434,
+    "cacheHitRate": 0.9419364196703272
   },
   "tools": [
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 26,
-        "requests": 347,
-        "toolRuns": 4291,
+        "requests": 348,
+        "toolRuns": 4293,
         "patches": 849,
-        "inputTokens": 1316217524,
-        "cachedInputTokens": 1293543686,
-        "outputTokens": 4039306,
-        "reasoningTokens": 915190,
-        "cacheHitRate": 0.9827734872188193
+        "inputTokens": 1316792431,
+        "cachedInputTokens": 1294117420,
+        "outputTokens": 4040216,
+        "reasoningTokens": 915219,
+        "cacheHitRate": 0.9827801174534546
       }
     },
     {
@@ -1626,10 +1626,10 @@
         "outputTokens": 70015
       },
       "claude": {
-        "requests": 22,
-        "toolRuns": 198,
-        "inputTokens": 80924628,
-        "outputTokens": 205665
+        "requests": 23,
+        "toolRuns": 200,
+        "inputTokens": 81499535,
+        "outputTokens": 206575
       },
       "gemini": {
         "requests": 9,
@@ -1641,6 +1641,13 @@
   ],
   "projects": [
     {
+      "name": "기타 실험 · 학습",
+      "requests": 406,
+      "codex": 179,
+      "claude": 123,
+      "gemini": 104
+    },
+    {
       "name": "NoWayOut (UE5)",
       "requests": 379,
       "codex": 288,
@@ -1648,17 +1655,10 @@
       "gemini": 91
     },
     {
-      "name": "기타 실험 · 학습",
-      "requests": 361,
-      "codex": 179,
-      "claude": 81,
-      "gemini": 101
-    },
-    {
       "name": "포트폴리오 · 지원서",
-      "requests": 351,
+      "requests": 352,
       "codex": 280,
-      "claude": 69,
+      "claude": 70,
       "gemini": 2
     },
     {
@@ -1697,18 +1697,18 @@
       "gemini": 0
     },
     {
-      "name": "ShukingBank (Web)",
-      "requests": 55,
-      "codex": 0,
-      "claude": 42,
-      "gemini": 13
-    },
-    {
       "name": "FURI (UE5)",
       "requests": 29,
       "codex": 0,
       "claude": 0,
       "gemini": 29
+    },
+    {
+      "name": "GearOfThree (UE5)",
+      "requests": 10,
+      "codex": 0,
+      "claude": 0,
+      "gemini": 10
     }
   ]
 }
