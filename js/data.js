@@ -220,7 +220,7 @@ window.PORTFOLIO = {
       tags: ["gas", "network", "data"],
       keywords: ["Local Prediction", "EffectContext", "NetSerialize", "SetByCaller"],
       cover: "assets/img/gas-hero.jpg",
-      clip: { src: "assets/clips/clip-furi.mp4", poster: "assets/clips/clip-furi.jpg" },
+      // clip-furi.mp4는 하늘만 보이는 3초 장면이라 목록에서는 cover(스킬 이펙트 전투 화면)를 씁니다.
       video: "https://youtu.be/Xfxez2yIG-M",
       result: "2인 Listen Server · 100ms 지연 환경에서 전투 테스트, 커스텀 NetSerialize로 DamageInfo의 필요한 필드만 전송",
       points: [
@@ -262,7 +262,7 @@ window.PORTFOLIO = {
       tags: ["ai", "data"],
       keywords: ["StateTree", "EQS", "Actor Pool", "CCD"],
       cover: "assets/img/gears-hero.jpg",
-      clip: { src: "assets/clips/clip-gear.mp4", poster: "assets/clips/clip-gear.jpg" },
+      // clip-gear.mp4는 거의 정지된 흐린 장면이라 목록에서는 cover(광장 교전 화면)를 씁니다.
       video: "https://youtu.be/IjFOWDw8AMk",
       result: "디버그 시각화와 인게임 전투로 타깃 판정 · 엄폐 선택 · 톱날 재사용 흐름 검증",
       points: [
