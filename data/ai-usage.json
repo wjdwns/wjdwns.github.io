@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T00:53:42+09:00",
+  "generatedAt": "2026-12-03T14:18:40+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -12,11 +12,11 @@
     "requests": 2066,
     "toolRuns": 25068,
     "patches": 3285,
-    "inputTokens": 4023655185,
-    "cachedInputTokens": 3790764037,
-    "outputTokens": 17110993,
+    "inputTokens": 4023946954,
+    "cachedInputTokens": 3791055396,
+    "outputTokens": 17111827,
     "reasoningTokens": 2677387,
-    "cacheHitRate": 0.9421195064457294
+    "cacheHitRate": 0.9421236013639558
   },
   "tools": [
     {
@@ -54,11 +54,11 @@
         "requests": 351,
         "toolRuns": 4370,
         "patches": 866,
-        "inputTokens": 1331137672,
-        "cachedInputTokens": 1308366403,
-        "outputTokens": 4084887,
+        "inputTokens": 1331429441,
+        "cachedInputTokens": 1308657762,
+        "outputTokens": 4085721,
         "reasoningTokens": 924172,
-        "cacheHitRate": 0.9828933779886293
+        "cacheHitRate": 0.9828968187883116
       }
     },
     {
@@ -1643,8 +1643,8 @@
       "claude": {
         "requests": 2,
         "toolRuns": 73,
-        "inputTokens": 13368328,
-        "outputTokens": 37547
+        "inputTokens": 13660097,
+        "outputTokens": 38381
       }
     }
   ],
