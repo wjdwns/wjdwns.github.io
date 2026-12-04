@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T12:00:02+09:00",
+  "generatedAt": "2026-12-05T00:00:03+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 144
   },
   "totals": {
-    "sessions": 187,
-    "requests": 2071,
-    "toolRuns": 25119,
-    "patches": 3287,
-    "inputTokens": 4060289303,
-    "cachedInputTokens": 3826660810,
-    "outputTokens": 17153884,
-    "reasoningTokens": 2688726,
-    "cacheHitRate": 0.9424601363190105
+    "sessions": 193,
+    "requests": 2097,
+    "toolRuns": 25693,
+    "patches": 3310,
+    "inputTokens": 4210162828,
+    "cachedInputTokens": 3974095076,
+    "outputTokens": 17532819,
+    "reasoningTokens": 2753140,
+    "cacheHitRate": 0.943929068388991
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-02",
-        "activeDays": 100
+        "to": "2026-12-04",
+        "activeDays": 101
       },
       "totals": {
-        "sessions": 80,
-        "requests": 1128,
-        "toolRuns": 11434,
+        "sessions": 84,
+        "requests": 1134,
+        "toolRuns": 11787,
         "patches": 233,
-        "inputTokens": 1585590010,
-        "cachedInputTokens": 1522315008,
-        "outputTokens": 6803881,
-        "reasoningTokens": 1434438,
-        "cacheHitRate": 0.9600937180475803
+        "inputTokens": 1637096607,
+        "cachedInputTokens": 1573141888,
+        "outputTokens": 6959786,
+        "reasoningTokens": 1474595,
+        "cacheHitRate": 0.9609340592812065
       }
     },
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 26,
-        "requests": 356,
-        "toolRuns": 4421,
-        "patches": 868,
-        "inputTokens": 1367771790,
-        "cachedInputTokens": 1344263176,
-        "outputTokens": 4127778,
-        "reasoningTokens": 935511,
-        "cacheHitRate": 0.9828124734170749
+        "requests": 374,
+        "toolRuns": 4497,
+        "patches": 877,
+        "inputTokens": 1443982355,
+        "cachedInputTokens": 1419569072,
+        "outputTokens": 4227330,
+        "reasoningTokens": 959768,
+        "cacheHitRate": 0.9830930877268234
       }
     },
     {
@@ -67,19 +67,19 @@
       "detail": "Gemini CLI · Antigravity",
       "range": {
         "from": "2026-03-28",
-        "to": "2026-12-02",
-        "activeDays": 66
+        "to": "2026-12-04",
+        "activeDays": 67
       },
       "totals": {
-        "sessions": 81,
-        "requests": 587,
-        "toolRuns": 9264,
-        "patches": 2186,
-        "inputTokens": 1106927503,
-        "cachedInputTokens": 960082626,
-        "outputTokens": 6222225,
+        "sessions": 83,
+        "requests": 589,
+        "toolRuns": 9409,
+        "patches": 2200,
+        "inputTokens": 1129083866,
+        "cachedInputTokens": 981384116,
+        "outputTokens": 6345703,
         "reasoningTokens": 318777,
-        "cacheHitRate": 0.8673401134202372
+        "cacheHitRate": 0.8691862009123775
       }
     }
   ],
@@ -1649,19 +1649,31 @@
     },
     {
       "date": "2026-12-04",
+      "codex": {
+        "requests": 6,
+        "toolRuns": 353,
+        "inputTokens": 51506597,
+        "outputTokens": 155905
+      },
       "claude": {
-        "requests": 5,
-        "toolRuns": 51,
-        "inputTokens": 36342349,
-        "outputTokens": 42057
+        "requests": 23,
+        "toolRuns": 127,
+        "inputTokens": 112552914,
+        "outputTokens": 141609
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 145,
+        "inputTokens": 22156363,
+        "outputTokens": 123478
       }
     }
   ],
   "projects": [
     {
       "name": "기타 실험 · 학습",
-      "requests": 406,
-      "codex": 179,
+      "requests": 412,
+      "codex": 185,
       "claude": 123,
       "gemini": 104
     },
@@ -1695,10 +1707,10 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 182,
+      "requests": 202,
       "codex": 0,
-      "claude": 160,
-      "gemini": 22
+      "claude": 178,
+      "gemini": 24
     },
     {
       "name": "OverCooked2 (UE5)",
