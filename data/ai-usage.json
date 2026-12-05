@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T00:00:03+09:00",
+  "generatedAt": "2026-12-05T12:55:24+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-04",
-    "activeDays": 144
+    "to": "2026-12-05",
+    "activeDays": 145
   },
   "totals": {
     "sessions": 193,
-    "requests": 2097,
-    "toolRuns": 25693,
-    "patches": 3310,
-    "inputTokens": 4210162828,
-    "cachedInputTokens": 3974095076,
-    "outputTokens": 17532819,
-    "reasoningTokens": 2753140,
-    "cacheHitRate": 0.943929068388991
+    "requests": 2100,
+    "toolRuns": 25703,
+    "patches": 3311,
+    "inputTokens": 4217822650,
+    "cachedInputTokens": 3980820479,
+    "outputTokens": 17543739,
+    "reasoningTokens": 2757373,
+    "cacheHitRate": 0.9438093559955633
   },
   "tools": [
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-04",
-        "activeDays": 24
+        "to": "2026-12-05",
+        "activeDays": 25
       },
       "totals": {
         "sessions": 26,
-        "requests": 374,
-        "toolRuns": 4497,
-        "patches": 877,
-        "inputTokens": 1443982355,
-        "cachedInputTokens": 1419569072,
-        "outputTokens": 4227330,
-        "reasoningTokens": 959768,
-        "cacheHitRate": 0.9830930877268234
+        "requests": 377,
+        "toolRuns": 4507,
+        "patches": 878,
+        "inputTokens": 1451642177,
+        "cachedInputTokens": 1426294475,
+        "outputTokens": 4238250,
+        "reasoningTokens": 964001,
+        "cacheHitRate": 0.9825386018664847
       }
     },
     {
@@ -1667,6 +1667,15 @@
         "inputTokens": 22156363,
         "outputTokens": 123478
       }
+    },
+    {
+      "date": "2026-12-05",
+      "claude": {
+        "requests": 3,
+        "toolRuns": 10,
+        "inputTokens": 7659822,
+        "outputTokens": 10920
+      }
     }
   ],
   "projects": [
@@ -1707,9 +1716,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 202,
+      "requests": 205,
       "codex": 0,
-      "claude": 178,
+      "claude": 181,
       "gemini": 24
     },
     {
