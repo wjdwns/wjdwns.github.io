@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:55:24+09:00",
+  "generatedAt": "2026-12-06T16:17:00+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-05",
-    "activeDays": 145
+    "to": "2026-12-06",
+    "activeDays": 146
   },
   "totals": {
     "sessions": 193,
-    "requests": 2100,
-    "toolRuns": 25703,
+    "requests": 2102,
+    "toolRuns": 25704,
     "patches": 3311,
-    "inputTokens": 4217822650,
-    "cachedInputTokens": 3980820479,
-    "outputTokens": 17543739,
-    "reasoningTokens": 2757373,
-    "cacheHitRate": 0.9438093559955633
+    "inputTokens": 4219383247,
+    "cachedInputTokens": 3981173000,
+    "outputTokens": 17547475,
+    "reasoningTokens": 2758533,
+    "cacheHitRate": 0.9435438231003622
   },
   "tools": [
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-05",
-        "activeDays": 25
+        "to": "2026-12-06",
+        "activeDays": 26
       },
       "totals": {
         "sessions": 26,
-        "requests": 377,
-        "toolRuns": 4507,
+        "requests": 379,
+        "toolRuns": 4508,
         "patches": 878,
-        "inputTokens": 1451642177,
-        "cachedInputTokens": 1426294475,
-        "outputTokens": 4238250,
-        "reasoningTokens": 964001,
-        "cacheHitRate": 0.9825386018664847
+        "inputTokens": 1453202774,
+        "cachedInputTokens": 1426646996,
+        "outputTokens": 4241986,
+        "reasoningTokens": 965161,
+        "cacheHitRate": 0.9817260340572402
       }
     },
     {
@@ -1671,10 +1671,19 @@
     {
       "date": "2026-12-05",
       "claude": {
-        "requests": 3,
-        "toolRuns": 10,
-        "inputTokens": 7659822,
-        "outputTokens": 10920
+        "requests": 4,
+        "toolRuns": 11,
+        "inputTokens": 8253797,
+        "outputTokens": 13201
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "claude": {
+        "requests": 1,
+        "toolRuns": 0,
+        "inputTokens": 966622,
+        "outputTokens": 1455
       }
     }
   ],
@@ -1695,9 +1704,9 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 355,
+      "requests": 356,
       "codex": 280,
-      "claude": 73,
+      "claude": 74,
       "gemini": 2
     },
     {
@@ -1716,9 +1725,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 205,
+      "requests": 206,
       "codex": 0,
-      "claude": 181,
+      "claude": 182,
       "gemini": 24
     },
     {
