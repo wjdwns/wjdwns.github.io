@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:17:00+09:00",
+  "generatedAt": "2026-12-07T00:00:03+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -9,14 +9,14 @@
   },
   "totals": {
     "sessions": 193,
-    "requests": 2102,
-    "toolRuns": 25704,
-    "patches": 3311,
-    "inputTokens": 4219383247,
-    "cachedInputTokens": 3981173000,
-    "outputTokens": 17547475,
-    "reasoningTokens": 2758533,
-    "cacheHitRate": 0.9435438231003622
+    "requests": 2107,
+    "toolRuns": 25757,
+    "patches": 3312,
+    "inputTokens": 4225323374,
+    "cachedInputTokens": 3987020582,
+    "outputTokens": 17576009,
+    "reasoningTokens": 2764902,
+    "cacheHitRate": 0.9436012889649189
   },
   "tools": [
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 26,
-        "requests": 379,
-        "toolRuns": 4508,
-        "patches": 878,
-        "inputTokens": 1453202774,
-        "cachedInputTokens": 1426646996,
-        "outputTokens": 4241986,
-        "reasoningTokens": 965161,
-        "cacheHitRate": 0.9817260340572402
+        "requests": 384,
+        "toolRuns": 4561,
+        "patches": 879,
+        "inputTokens": 1459142901,
+        "cachedInputTokens": 1432494578,
+        "outputTokens": 4270520,
+        "reasoningTokens": 971530,
+        "cacheHitRate": 0.9817370026049286
       }
     },
     {
@@ -1680,10 +1680,10 @@
     {
       "date": "2026-12-06",
       "claude": {
-        "requests": 1,
-        "toolRuns": 0,
-        "inputTokens": 966622,
-        "outputTokens": 1455
+        "requests": 6,
+        "toolRuns": 53,
+        "inputTokens": 6906749,
+        "outputTokens": 29989
       }
     }
   ],
@@ -1717,18 +1717,18 @@
       "gemini": 100
     },
     {
+      "name": "ProjectJ (UE5)",
+      "requests": 211,
+      "codex": 0,
+      "claude": 187,
+      "gemini": 24
+    },
+    {
       "name": "InteReal (UE5)",
       "requests": 210,
       "codex": 83,
       "claude": 0,
       "gemini": 127
-    },
-    {
-      "name": "ProjectJ (UE5)",
-      "requests": 206,
-      "codex": 0,
-      "claude": 182,
-      "gemini": 24
     },
     {
       "name": "OverCooked2 (UE5)",
