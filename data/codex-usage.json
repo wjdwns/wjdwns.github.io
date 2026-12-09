@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T15:34:52+09:00",
+  "generatedAt": "2026-12-10T00:00:02+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-04",
-    "activeDays": 101
+    "to": "2026-12-09",
+    "activeDays": 102
   },
   "totals": {
-    "sessions": 84,
-    "requests": 1134,
-    "toolRuns": 11787,
+    "sessions": 88,
+    "requests": 1141,
+    "toolRuns": 11914,
     "patches": 233,
-    "inputTokens": 1637096607,
-    "cachedInputTokens": 1573141888,
-    "outputTokens": 6959786,
-    "reasoningTokens": 1474595,
+    "inputTokens": 1655440125,
+    "cachedInputTokens": 1590815616,
+    "outputTokens": 7075200,
+    "reasoningTokens": 1498337,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9609340592812065
+    "cacheHitRate": 0.9609623398490477
   },
   "daily": [
     {
@@ -827,6 +827,14 @@
       "inputTokens": 51506597,
       "cachedInputTokens": 50826880,
       "outputTokens": 155905
+    },
+    {
+      "date": "2026-12-09",
+      "requests": 7,
+      "toolRuns": 127,
+      "inputTokens": 18343518,
+      "cachedInputTokens": 17673728,
+      "outputTokens": 115414
     }
   ],
   "projects": [
@@ -844,9 +852,9 @@
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 185,
-      "toolRuns": 1885,
-      "inputTokens": 241556416
+      "requests": 192,
+      "toolRuns": 2012,
+      "inputTokens": 259899934
     },
     {
       "name": "Orbit · Ourbit (Flutter)",
@@ -881,8 +889,8 @@
     },
     {
       "name": "설계",
-      "turns": 69,
-      "inputTokens": 83285900
+      "turns": 71,
+      "inputTokens": 87986166
     },
     {
       "name": "구현·제작",
@@ -891,8 +899,8 @@
     },
     {
       "name": "검증",
-      "turns": 214,
-      "inputTokens": 828162530
+      "turns": 216,
+      "inputTokens": 841286465
     },
     {
       "name": "수정",
@@ -901,8 +909,8 @@
     },
     {
       "name": "기타",
-      "turns": 737,
-      "inputTokens": 447289193
+      "turns": 738,
+      "inputTokens": 447808510
     }
   ]
 }
