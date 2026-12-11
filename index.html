@@ -15,10 +15,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" />
-  <link rel="stylesheet" href="css/style.css?v=28e98e63d0" />
-  <link rel="stylesheet" href="css/theme.css?v=28e98e63d0" />
+  <link rel="stylesheet" href="css/style.css?v=74afbddb5d" />
+  <link rel="stylesheet" href="css/theme.css?v=74afbddb5d" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" />
-  <link rel="stylesheet" href="css/case.css?v=28e98e63d0" />
+  <link rel="stylesheet" href="css/case.css?v=74afbddb5d" />
   <script>
     try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
@@ -63,6 +63,44 @@
           <a class="btn" href="#ai">AI 활용능력</a>
           <a class="btn" href="#blog">블로그</a>
         </div>
+        <details class="hiring-support">
+          <summary>
+            <strong>고용지원금 대상</strong>
+            <span>기업 신청 조건 보기</span>
+          </summary>
+          <div class="hiring-support__body">
+            <p>채용 시 회사가 검토할 수 있는 장려금입니다. 제게 적용되는 제도와 확인 서류는 채용 과정에서 문의해 주세요.</p>
+
+            <section class="hiring-support__program" aria-labelledby="employment-incentive-title">
+              <h2 id="employment-incentive-title">고용촉진장려금</h2>
+              <ul>
+                <li><strong>지원 대상</strong> 채용 전 구직등록을 마친 실업자 중 지정 취업지원 프로그램 이수자, 이수 면제자 등.</li>
+                <li><strong>회사 요건</strong> 원칙적으로 기간의 정함이 없는 근로계약으로 신규 채용하고, 고용보험에 가입해 6개월 이상 고용을 유지해야 합니다. 채용 전 3개월부터 채용 후 최대 1년까지 고용조정으로 인한 이직 제한이 적용됩니다.</li>
+                <li><strong>지원 및 신청</strong> 우선지원대상기업은 1인당 1년 최대 720만 원. 사업주가 6개월 단위로 고용24 또는 관할 고용센터에 신청합니다. 2026년 7월 1일 이후 채용분은 채용일로부터 1년 6개월 이내에 최초 신청해야 합니다.</li>
+              </ul>
+              <p class="hiring-support__links">
+                <a href="https://moel.go.kr/news/notice/noticeView.do?bbs_seq=20251201775" target="_blank" rel="noopener">고용노동부 사업 공고 ↗</a>
+                <a href="https://www.law.go.kr/lsInfoP.do?ancYnChk=0&amp;efYd=20260918&amp;lsiSeq=288723#J45:0" target="_blank" rel="noopener">신청 기한 근거 ↗</a>
+              </p>
+            </section>
+
+            <section class="hiring-support__program" aria-labelledby="youth-incentive-title">
+              <h2 id="youth-incentive-title">청년일자리도약장려금</h2>
+              <ul>
+                <li><strong>지원 대상</strong> 채용일 기준 만 15~34세. 수도권은 4개월 이상 실업 등 취업애로청년 기준에 해당해야 합니다. 비수도권은 청년 요건을 적용합니다.</li>
+                <li><strong>회사 요건</strong> 고용보험 기준 피보험자 5명 이상인 우선지원대상기업이 기본이며, 비수도권은 중견기업도 가능합니다. 일부 업종·기업은 1명 이상부터 가능합니다.</li>
+                <li><strong>채용 요건</strong> 2026년 내 정규직 채용, 고용보험 가입, 6개월 이상 고용 유지, 주 28시간 이상, 최저임금 준수, 월평균 급여 450만 원 이하.</li>
+                <li><strong>지원 및 신청</strong> 기업에 1인당 1년 최대 720만 원. 고용24에서 사업장 관할 운영기관에 채용 전 참여 신청·승인을 받는 것이 원칙이며, 먼저 채용했다면 채용일부터 3개월 이내 신청해야 합니다.</li>
+              </ul>
+              <p class="hiring-support__links">
+                <a href="https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20260400705" target="_blank" rel="noopener">2026년 사업 지침 ↗</a>
+                <a href="https://www.work24.go.kr/wk/k/a/1430/operOrgList.do?topArea=EBM00" target="_blank" rel="noopener">고용24 운영기관 찾기 ↗</a>
+              </p>
+            </section>
+
+            <p class="hiring-support__note">2026년 12월 기준. 실제 지급 여부는 기업과 채용 요건 심사에 따라 결정됩니다. 제도 문의는 고용노동부 <a href="tel:1350">1350</a> 또는 사업장 관할 고용센터로 해 주세요.</p>
+          </div>
+        </details>
         <ul class="hero__links" id="heroLinks"></ul>
       </div>
       <aside class="glance" id="heroGlance" aria-label="한눈에 보기"></aside>
@@ -336,14 +374,14 @@
 
   <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
-  <script src="js/data.js?v=28e98e63d0"></script>
-  <script src="js/details.js?v=28e98e63d0"></script>
-  <script src="js/code.js?v=28e98e63d0"></script>
-  <script src="js/main.js?v=28e98e63d0"></script>
-  <script src="js/blog.js?v=28e98e63d0"></script>
-  <script src="js/home.js?v=28e98e63d0"></script>
-  <script src="js/ai-usage.js?v=28e98e63d0"></script>
-  <script src="js/ai-page.js?v=28e98e63d0"></script>
-  <script src="js/analytics.js?v=28e98e63d0"></script>
+  <script src="js/data.js?v=74afbddb5d"></script>
+  <script src="js/details.js?v=74afbddb5d"></script>
+  <script src="js/code.js?v=74afbddb5d"></script>
+  <script src="js/main.js?v=74afbddb5d"></script>
+  <script src="js/blog.js?v=74afbddb5d"></script>
+  <script src="js/home.js?v=74afbddb5d"></script>
+  <script src="js/ai-usage.js?v=74afbddb5d"></script>
+  <script src="js/ai-page.js?v=74afbddb5d"></script>
+  <script src="js/analytics.js?v=74afbddb5d"></script>
 </body>
 </html>

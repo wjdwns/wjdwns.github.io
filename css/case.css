@@ -85,6 +85,33 @@ h1, h2, h3, h4 { font-weight: 600; letter-spacing: -0.025em; }
 .hero h1 { font-weight: 600; letter-spacing: -0.03em; line-height: 1.22; font-size: clamp(32px, 4vw, 50px); }
 .hero h1 span.hl { background: none; color: var(--ink); }
 .hero__summary { color: var(--ink-2); }
+.hero:has(.hiring-support[open]) { align-items: start; }
+.hero:has(.hiring-support[open]) .glance { align-self: start; }
+
+.hiring-support { margin-top: 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.hiring-support summary {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; min-height: 46px;
+  padding: 10px 14px; border-radius: var(--radius-sm); background: var(--accent-soft);
+  color: var(--accent-ink); font-size: 14px; list-style: none; cursor: pointer;
+}
+.hiring-support summary::-webkit-details-marker { display: none; }
+.hiring-support summary:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.hiring-support summary::after {
+  content: ""; width: 7px; height: 7px; margin-left: auto; margin-right: 2px; flex: none;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg);
+}
+.hiring-support[open] summary { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.hiring-support[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.hiring-support__body { padding: 14px; color: var(--ink-2); font-size: 14px; }
+.hiring-support__program, .hiring-support__note { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.hiring-support__program h2 { margin-bottom: 8px; color: var(--ink); font-size: 16px; }
+.hiring-support__program ul { list-style: disc; padding-inline-start: 1.2em; }
+.hiring-support__program li + li { margin-top: 4px; }
+.hiring-support__program strong { color: var(--ink); }
+.hiring-support__links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; }
+.hiring-support__body a { color: var(--accent-ink); text-underline-offset: 3px; }
+.hiring-support__note { font-size: 13px; }
+
 .bento { display: flex; flex-direction: column; gap: 0; align-self: end; }
 .stat { flex-direction: row; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 0; min-height: 0;
   border: 0 !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; background: transparent !important; color: var(--ink) !important; }
