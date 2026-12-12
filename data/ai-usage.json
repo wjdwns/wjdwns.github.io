@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T15:36:42+09:00",
+  "generatedAt": "2026-12-12T17:58:36+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 150
   },
   "totals": {
-    "sessions": 197,
-    "requests": 2154,
-    "toolRuns": 26301,
+    "sessions": 198,
+    "requests": 2158,
+    "toolRuns": 26344,
     "patches": 3371,
-    "inputTokens": 4317755512,
-    "cachedInputTokens": 4077661216,
-    "outputTokens": 18084931,
-    "reasoningTokens": 2881115,
-    "cacheHitRate": 0.9443937260151195
+    "inputTokens": 4322769228,
+    "cachedInputTokens": 4082545952,
+    "outputTokens": 18099253,
+    "reasoningTokens": 2884072,
+    "cacheHitRate": 0.9444283829809847
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-09",
-        "activeDays": 102
+        "to": "2026-12-11",
+        "activeDays": 103
       },
       "totals": {
-        "sessions": 88,
-        "requests": 1141,
-        "toolRuns": 11914,
+        "sessions": 89,
+        "requests": 1145,
+        "toolRuns": 11957,
         "patches": 233,
-        "inputTokens": 1655440125,
-        "cachedInputTokens": 1590815616,
-        "outputTokens": 7075200,
-        "reasoningTokens": 1498337,
-        "cacheHitRate": 0.9609623398490477
+        "inputTokens": 1660453841,
+        "cachedInputTokens": 1595700352,
+        "outputTokens": 7089522,
+        "reasoningTokens": 1501294,
+        "cacheHitRate": 0.9610025359325842
       }
     },
     {
@@ -1721,6 +1721,12 @@
     },
     {
       "date": "2026-12-11",
+      "codex": {
+        "requests": 4,
+        "toolRuns": 43,
+        "inputTokens": 5013716,
+        "outputTokens": 14322
+      },
       "claude": {
         "requests": 6,
         "toolRuns": 68,
@@ -1746,8 +1752,8 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 356,
-      "codex": 280,
+      "requests": 360,
+      "codex": 284,
       "claude": 74,
       "gemini": 2
     },
