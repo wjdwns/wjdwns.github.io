@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:24:29+09:00",
+  "generatedAt": "2026-12-15T00:00:04+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 151
   },
   "totals": {
-    "sessions": 199,
-    "requests": 2180,
-    "toolRuns": 26486,
-    "patches": 3373,
-    "inputTokens": 4338864508,
-    "cachedInputTokens": 4097694728,
-    "outputTokens": 18181841,
-    "reasoningTokens": 2900423,
-    "cacheHitRate": 0.9444163836977783
+    "sessions": 185,
+    "requests": 2158,
+    "toolRuns": 26095,
+    "patches": 3406,
+    "inputTokens": 4296210547,
+    "cachedInputTokens": 4056519381,
+    "outputTokens": 18091898,
+    "reasoningTokens": 2901638,
+    "cacheHitRate": 0.9442087012780661
   },
   "tools": [
     {
@@ -26,18 +26,18 @@
       "range": {
         "from": "2026-06-18",
         "to": "2026-12-14",
-        "activeDays": 104
+        "activeDays": 99
       },
       "totals": {
-        "sessions": 90,
-        "requests": 1157,
-        "toolRuns": 12041,
+        "sessions": 75,
+        "requests": 1122,
+        "toolRuns": 11222,
         "patches": 233,
-        "inputTokens": 1666684747,
-        "cachedInputTokens": 1601757824,
-        "outputTokens": 7118916,
-        "reasoningTokens": 1501695,
-        "cacheHitRate": 0.9610442687995632
+        "inputTokens": 1542446671,
+        "cachedInputTokens": 1480037632,
+        "outputTokens": 6499234,
+        "reasoningTokens": 1347069,
+        "cacheHitRate": 0.9595389324160304
       }
     },
     {
@@ -50,15 +50,15 @@
         "activeDays": 31
       },
       "totals": {
-        "sessions": 26,
-        "requests": 434,
-        "toolRuns": 5036,
-        "patches": 940,
-        "inputTokens": 1543095895,
-        "cachedInputTokens": 1514552788,
-        "outputTokens": 4717222,
-        "reasoningTokens": 1079951,
-        "cacheHitRate": 0.9815027004527156
+        "sessions": 27,
+        "requests": 447,
+        "toolRuns": 5464,
+        "patches": 973,
+        "inputTokens": 1624680010,
+        "cachedInputTokens": 1595097633,
+        "outputTokens": 5246961,
+        "reasoningTokens": 1235792,
+        "cacheHitRate": 0.9817918748197068
       }
     },
     {
@@ -1532,12 +1532,6 @@
     },
     {
       "date": "2026-11-25",
-      "codex": {
-        "requests": 11,
-        "toolRuns": 233,
-        "inputTokens": 33790706,
-        "outputTokens": 232746
-      },
       "claude": {
         "requests": 47,
         "toolRuns": 726,
@@ -1553,12 +1547,6 @@
     },
     {
       "date": "2026-11-26",
-      "codex": {
-        "requests": 10,
-        "toolRuns": 178,
-        "inputTokens": 23523021,
-        "outputTokens": 85449
-      },
       "claude": {
         "requests": 36,
         "toolRuns": 428,
@@ -1598,12 +1586,6 @@
     },
     {
       "date": "2026-12-01",
-      "codex": {
-        "requests": 4,
-        "toolRuns": 19,
-        "inputTokens": 2223461,
-        "outputTokens": 30714
-      },
       "claude": {
         "requests": 22,
         "toolRuns": 230,
@@ -1619,12 +1601,6 @@
     },
     {
       "date": "2026-12-02",
-      "codex": {
-        "requests": 9,
-        "toolRuns": 85,
-        "inputTokens": 9288139,
-        "outputTokens": 70015
-      },
       "claude": {
         "requests": 24,
         "toolRuns": 204,
@@ -1649,12 +1625,6 @@
     },
     {
       "date": "2026-12-04",
-      "codex": {
-        "requests": 6,
-        "toolRuns": 353,
-        "inputTokens": 51506597,
-        "outputTokens": 155905
-      },
       "claude": {
         "requests": 23,
         "toolRuns": 127,
@@ -1698,10 +1668,10 @@
     {
       "date": "2026-12-09",
       "codex": {
-        "requests": 7,
-        "toolRuns": 127,
-        "inputTokens": 18343518,
-        "outputTokens": 115414
+        "requests": 1,
+        "toolRuns": 9,
+        "inputTokens": 519317,
+        "outputTokens": 4740
       },
       "claude": {
         "requests": 27,
@@ -1737,24 +1707,24 @@
     {
       "date": "2026-12-14",
       "codex": {
-        "requests": 12,
-        "toolRuns": 84,
-        "inputTokens": 6230906,
-        "outputTokens": 29394
+        "requests": 23,
+        "toolRuns": 251,
+        "inputTokens": 20148955,
+        "outputTokens": 95215
       },
       "claude": {
-        "requests": 10,
-        "toolRuns": 58,
-        "inputTokens": 9864374,
-        "outputTokens": 53194
+        "requests": 23,
+        "toolRuns": 486,
+        "inputTokens": 91448489,
+        "outputTokens": 582933
       }
     }
   ],
   "projects": [
     {
       "name": "기타 실험 · 학습",
-      "requests": 431,
-      "codex": 204,
+      "requests": 403,
+      "codex": 176,
       "claude": 123,
       "gemini": 104
     },
@@ -1767,8 +1737,8 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 363,
-      "codex": 284,
+      "requests": 356,
+      "codex": 277,
       "claude": 77,
       "gemini": 2
     },
@@ -1781,9 +1751,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 258,
+      "requests": 271,
       "codex": 0,
-      "claude": 234,
+      "claude": 247,
       "gemini": 24
     },
     {
