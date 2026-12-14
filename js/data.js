@@ -24,7 +24,7 @@ window.PORTFOLIO = {
     { value: "1등", unit: "", label: "원티드 협업과정 최우수상", href: "#project-intereal" },
     { value: "2년 2개월", unit: "", label: "앱 · 서버 실무 경력", href: "#career" },
     // 값은 data/ai-usage.json이 있으면 Codex · Claude · Gemini 합계로 자동 갱신됩니다(main.js applyAiUsage).
-    { value: "2,064", unit: "건", label: "AI 작업 요청", sub: "Codex · Claude · Gemini · 결과는 빌드 · 테스트 · 코드 리뷰로 직접 검증", href: "#ai-log", foot: true },
+    { value: "2,158", unit: "건", label: "AI 작업 요청", sub: "Codex · Claude · Gemini · 결과는 빌드 · 테스트 · 코드 리뷰로 직접 검증", href: "#ai-log", foot: true },
   ],
 
   /* 홈 화면: 핵심 역량(근거는 프로젝트 구현 상세로 바로 연결) · 대표 프로젝트 */
@@ -377,7 +377,7 @@ window.PORTFOLIO = {
         keep: ["설계 방향과 클래스 책임 결정", "변경 범위 리뷰 후 반영", "테스트 실행과 커밋은 직접", "완료 보고만으로 완료 판정하지 않기"],
       },
       {
-        // 근거: ~/.claude/projects 기록 — ProjectJ 155건 · 포트폴리오 68건, 브라우저 도구 호출 약 200회, 계획 갱신 239회
+        // 근거(2026-12-14 기준): ~/.claude/projects 기록 — ProjectJ 227건 · 포트폴리오 74건, 브라우저 도구 호출 약 240회, 계획 갱신 239회, 사용자에게 되물은 질문 26회
         name: "Claude",
         usage: "claude",
         kind: "Claude Code · 프로토타입 · 도구 제작",
@@ -388,6 +388,7 @@ window.PORTFOLIO = {
           "AI 협업 평가 모의 응시 환경 제작",
           "브라우저 자동화로 화면 · 콘솔 오류 확인",
           "작업 전 단계 계획을 세우고 진행 상황 공유",
+          "요구가 모호하면 선택지로 정리해 먼저 되묻게 하기",
         ],
         keep: ["무엇을 만들지와 범위 결정", "화면 결과를 직접 보고 승인", "공개 · 배포 여부 결정"],
       },
@@ -434,7 +435,7 @@ window.PORTFOLIO = {
         {
           title: "긴 지시는 파일로, 대화는 짧게",
           research: "모든 자료를 미리 넣지 말고 파일 경로 같은 가벼운 식별자만 두었다가 필요할 때 불러오는 just-in-time 방식이 효과적입니다 [4].",
-          mine: "지시서 · 로그 · 프로파일링 CSV · 스크린샷은 첨부 파일로 넘기고(117건), 대화는 '다음', '진행해'처럼 짧게 이어갔습니다. 요청 길이의 중앙값은 38자입니다.",
+          mine: "지시서 · 로그 · 프로파일링 CSV · 스크린샷은 첨부 파일로 넘기고(117건), 대화는 '다음', '진행해'처럼 짧게 이어갔습니다. 요청 길이의 중앙값은 38자입니다 (Codex 기록 기준).",
           refs: [4],
           stat: "38자",
         },

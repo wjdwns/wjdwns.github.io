@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T13:19:43+09:00",
+  "generatedAt": "2026-12-14T17:05:46+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-11",
-    "activeDays": 103
+    "to": "2026-12-14",
+    "activeDays": 104
   },
   "totals": {
-    "sessions": 89,
-    "requests": 1145,
-    "toolRuns": 11957,
+    "sessions": 90,
+    "requests": 1157,
+    "toolRuns": 12041,
     "patches": 233,
-    "inputTokens": 1660453841,
-    "cachedInputTokens": 1595700352,
-    "outputTokens": 7089522,
-    "reasoningTokens": 1501294,
+    "inputTokens": 1666684747,
+    "cachedInputTokens": 1601757824,
+    "outputTokens": 7118916,
+    "reasoningTokens": 1501695,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9610025359325842
+    "cacheHitRate": 0.9610442687995632
   },
   "daily": [
     {
@@ -843,6 +843,14 @@
       "inputTokens": 5013716,
       "cachedInputTokens": 4884736,
       "outputTokens": 14322
+    },
+    {
+      "date": "2026-12-14",
+      "requests": 12,
+      "toolRuns": 84,
+      "inputTokens": 6230906,
+      "cachedInputTokens": 6057472,
+      "outputTokens": 29394
     }
   ],
   "projects": [
@@ -860,9 +868,9 @@
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 192,
-      "toolRuns": 2012,
-      "inputTokens": 259899934
+      "requests": 204,
+      "toolRuns": 2096,
+      "inputTokens": 266130840
     },
     {
       "name": "Orbit · Ourbit (Flutter)",
@@ -917,8 +925,8 @@
     },
     {
       "name": "기타",
-      "turns": 741,
-      "inputTokens": 448558157
+      "turns": 752,
+      "inputTokens": 454789063
     }
   ]
 }

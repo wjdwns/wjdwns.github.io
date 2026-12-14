@@ -642,6 +642,11 @@ function applyAiUsage(J) {
     cache.stat = rate(T.cacheHitRate);
     cache.mine = cache.mine.replace(/기록상 .*$/, `기록상 세 에이전트 입력 토큰의 약 ${rate(T.cacheHitRate)}가 캐시에서 처리됐습니다 (${J.tools.map((t) => `${t.name} ${rate(t.totals.cacheHitRate)}`).join(" · ")}).`);
   }
+  // AI 사용로그 하단 인사이트 카드도 세 도구 합계로 맞춥니다(Codex 전용 값을 덮어씀).
+  const ins = P.ai.usage.insights || [];
+  const perReq = (T.toolRuns / Math.max(1, T.requests)).toFixed(1);
+  if (ins[0]) { ins[0].big = `${perReq}회`; ins[0].body = `Codex · Claude · Gemini에 맡긴 ${nf.format(T.requests)}건의 요청이 ${nf.format(T.toolRuns)}번의 명령 실행 · 파일 수정으로 이어졌습니다. 질문 하나가 아니라 '탐색 → 수정 → 빌드 확인' 단위로 맡깁니다.`; }
+  if (ins[1]) { ins[1].big = rate(T.cacheHitRate); ins[1].body = `세 에이전트 입력 토큰의 약 ${rate(T.cacheHitRate)}가 캐시에서 재사용됐습니다. 프로젝트 문서와 코드 맥락을 한 세션에 쌓아 두고 긴 작업을 이어갑니다.`; }
 }
 
 const loadJson = (url) => fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject()));
