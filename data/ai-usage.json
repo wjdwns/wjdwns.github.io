@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:13:05+09:00",
+  "generatedAt": "2026-12-16T00:00:03+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 152
   },
   "totals": {
-    "sessions": 186,
-    "requests": 2175,
-    "toolRuns": 26403,
-    "patches": 3434,
-    "inputTokens": 4350951600,
-    "cachedInputTokens": 4110484028,
-    "outputTokens": 18251264,
-    "reasoningTokens": 2940485,
-    "cacheHitRate": 0.9447321887009729
+    "sessions": 188,
+    "requests": 2286,
+    "toolRuns": 28234,
+    "patches": 3500,
+    "inputTokens": 4684440475,
+    "cachedInputTokens": 4439636820,
+    "outputTokens": 19581367,
+    "reasoningTokens": 3247238,
+    "cacheHitRate": 0.9477411109594684
   },
   "tools": [
     {
@@ -29,15 +29,15 @@
         "activeDays": 100
       },
       "totals": {
-        "sessions": 75,
-        "requests": 1127,
-        "toolRuns": 11299,
+        "sessions": 76,
+        "requests": 1142,
+        "toolRuns": 11720,
         "patches": 233,
-        "inputTokens": 1557478952,
-        "cachedInputTokens": 1494991232,
-        "outputTokens": 6525740,
-        "reasoningTokens": 1348504,
-        "cacheHitRate": 0.9598789313205435
+        "inputTokens": 1617402241,
+        "cachedInputTokens": 1554164902,
+        "outputTokens": 6682718,
+        "reasoningTokens": 1369649,
+        "cacheHitRate": 0.9609019096196492
       }
     },
     {
@@ -50,15 +50,15 @@
         "activeDays": 32
       },
       "totals": {
-        "sessions": 27,
-        "requests": 457,
-        "toolRuns": 5695,
-        "patches": 1001,
-        "inputTokens": 1664388782,
-        "cachedInputTokens": 1634108680,
-        "outputTokens": 5379821,
-        "reasoningTokens": 1273204,
-        "cacheHitRate": 0.9818070739676494
+        "sessions": 28,
+        "requests": 553,
+        "toolRuns": 7105,
+        "patches": 1067,
+        "inputTokens": 1937954368,
+        "cachedInputTokens": 1904087802,
+        "outputTokens": 6552946,
+        "reasoningTokens": 1558812,
+        "cacheHitRate": 0.9825245802691677
       }
     },
     {
@@ -1415,17 +1415,17 @@
     },
     {
       "date": "2026-11-15",
-      "claude": {
-        "requests": 3,
-        "toolRuns": 25,
-        "inputTokens": 17312787,
-        "outputTokens": 12441
-      },
       "gemini": {
         "requests": 3,
         "toolRuns": 0,
         "inputTokens": 27403,
         "outputTokens": 41
+      },
+      "claude": {
+        "requests": 3,
+        "toolRuns": 25,
+        "inputTokens": 17312787,
+        "outputTokens": 12441
       }
     },
     {
@@ -1722,16 +1722,16 @@
     {
       "date": "2026-12-15",
       "codex": {
-        "requests": 5,
-        "toolRuns": 77,
-        "inputTokens": 15032281,
-        "outputTokens": 26506
+        "requests": 20,
+        "toolRuns": 498,
+        "inputTokens": 74955570,
+        "outputTokens": 183484
       },
       "claude": {
-        "requests": 10,
-        "toolRuns": 231,
-        "inputTokens": 39708772,
-        "outputTokens": 132860
+        "requests": 106,
+        "toolRuns": 1641,
+        "inputTokens": 313274358,
+        "outputTokens": 1305985
       },
       "gemini": {
         "requests": 2,
@@ -1744,8 +1744,8 @@
   "projects": [
     {
       "name": "기타 실험 · 학습",
-      "requests": 408,
-      "codex": 181,
+      "requests": 423,
+      "codex": 196,
       "claude": 123,
       "gemini": 104
     },
@@ -1757,18 +1757,18 @@
       "gemini": 91
     },
     {
+      "name": "ProjectJ (UE5)",
+      "requests": 379,
+      "codex": 0,
+      "claude": 353,
+      "gemini": 26
+    },
+    {
       "name": "포트폴리오 · 지원서",
       "requests": 356,
       "codex": 277,
       "claude": 77,
       "gemini": 2
-    },
-    {
-      "name": "ProjectJ (UE5)",
-      "requests": 283,
-      "codex": 0,
-      "claude": 257,
-      "gemini": 26
     },
     {
       "name": "Orbit · Ourbit (Flutter)",
