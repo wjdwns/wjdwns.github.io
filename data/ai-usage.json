@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:00:04+09:00",
+  "generatedAt": "2026-12-15T12:13:05+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-14",
-    "activeDays": 151
+    "to": "2026-12-15",
+    "activeDays": 152
   },
   "totals": {
-    "sessions": 185,
-    "requests": 2158,
-    "toolRuns": 26095,
-    "patches": 3406,
-    "inputTokens": 4296210547,
-    "cachedInputTokens": 4056519381,
-    "outputTokens": 18091898,
-    "reasoningTokens": 2901638,
-    "cacheHitRate": 0.9442087012780661
+    "sessions": 186,
+    "requests": 2175,
+    "toolRuns": 26403,
+    "patches": 3434,
+    "inputTokens": 4350951600,
+    "cachedInputTokens": 4110484028,
+    "outputTokens": 18251264,
+    "reasoningTokens": 2940485,
+    "cacheHitRate": 0.9447321887009729
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-14",
-        "activeDays": 99
+        "to": "2026-12-15",
+        "activeDays": 100
       },
       "totals": {
         "sessions": 75,
-        "requests": 1122,
-        "toolRuns": 11222,
+        "requests": 1127,
+        "toolRuns": 11299,
         "patches": 233,
-        "inputTokens": 1542446671,
-        "cachedInputTokens": 1480037632,
-        "outputTokens": 6499234,
-        "reasoningTokens": 1347069,
-        "cacheHitRate": 0.9595389324160304
+        "inputTokens": 1557478952,
+        "cachedInputTokens": 1494991232,
+        "outputTokens": 6525740,
+        "reasoningTokens": 1348504,
+        "cacheHitRate": 0.9598789313205435
       }
     },
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-14",
-        "activeDays": 31
+        "to": "2026-12-15",
+        "activeDays": 32
       },
       "totals": {
         "sessions": 27,
-        "requests": 447,
-        "toolRuns": 5464,
-        "patches": 973,
-        "inputTokens": 1624680010,
-        "cachedInputTokens": 1595097633,
-        "outputTokens": 5246961,
-        "reasoningTokens": 1235792,
-        "cacheHitRate": 0.9817918748197068
+        "requests": 457,
+        "toolRuns": 5695,
+        "patches": 1001,
+        "inputTokens": 1664388782,
+        "cachedInputTokens": 1634108680,
+        "outputTokens": 5379821,
+        "reasoningTokens": 1273204,
+        "cacheHitRate": 0.9818070739676494
       }
     },
     {
@@ -67,12 +67,12 @@
       "detail": "Gemini CLI · Antigravity",
       "range": {
         "from": "2026-03-28",
-        "to": "2026-12-04",
-        "activeDays": 67
+        "to": "2026-12-15",
+        "activeDays": 68
       },
       "totals": {
-        "sessions": 83,
-        "requests": 589,
+        "sessions": 84,
+        "requests": 591,
         "toolRuns": 9409,
         "patches": 2200,
         "inputTokens": 1129083866,
@@ -1718,13 +1718,34 @@
         "inputTokens": 91448489,
         "outputTokens": 582933
       }
+    },
+    {
+      "date": "2026-12-15",
+      "codex": {
+        "requests": 5,
+        "toolRuns": 77,
+        "inputTokens": 15032281,
+        "outputTokens": 26506
+      },
+      "claude": {
+        "requests": 10,
+        "toolRuns": 231,
+        "inputTokens": 39708772,
+        "outputTokens": 132860
+      },
+      "gemini": {
+        "requests": 2,
+        "toolRuns": 0,
+        "inputTokens": 0,
+        "outputTokens": 0
+      }
     }
   ],
   "projects": [
     {
       "name": "기타 실험 · 학습",
-      "requests": 403,
-      "codex": 176,
+      "requests": 408,
+      "codex": 181,
       "claude": 123,
       "gemini": 104
     },
@@ -1743,18 +1764,18 @@
       "gemini": 2
     },
     {
+      "name": "ProjectJ (UE5)",
+      "requests": 283,
+      "codex": 0,
+      "claude": 257,
+      "gemini": 26
+    },
+    {
       "name": "Orbit · Ourbit (Flutter)",
       "requests": 274,
       "codex": 174,
       "claude": 0,
       "gemini": 100
-    },
-    {
-      "name": "ProjectJ (UE5)",
-      "requests": 271,
-      "codex": 0,
-      "claude": 247,
-      "gemini": 24
     },
     {
       "name": "InteReal (UE5)",
