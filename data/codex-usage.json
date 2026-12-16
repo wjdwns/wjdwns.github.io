@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:21:14+09:00",
+  "generatedAt": "2026-12-17T00:00:02+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
@@ -8,16 +8,16 @@
     "activeDays": 101
   },
   "totals": {
-    "sessions": 76,
-    "requests": 1147,
-    "toolRuns": 11902,
+    "sessions": 77,
+    "requests": 1161,
+    "toolRuns": 12136,
     "patches": 233,
-    "inputTokens": 1647862393,
-    "cachedInputTokens": 1584392619,
-    "outputTokens": 6731449,
-    "reasoningTokens": 1374973,
+    "inputTokens": 1687564951,
+    "cachedInputTokens": 1623380161,
+    "outputTokens": 6805512,
+    "reasoningTokens": 1383528,
     "guardianReviews": 244,
-    "cacheHitRate": 0.961483571522953
+    "cacheHitRate": 0.9619660327965652
   },
   "daily": [
     {
@@ -822,11 +822,11 @@
     },
     {
       "date": "2026-12-16",
-      "requests": 5,
-      "toolRuns": 182,
-      "inputTokens": 30460152,
-      "cachedInputTokens": 30227717,
-      "outputTokens": 48731
+      "requests": 19,
+      "toolRuns": 416,
+      "inputTokens": 70162710,
+      "cachedInputTokens": 69215259,
+      "outputTokens": 122794
     }
   ],
   "projects": [
@@ -838,9 +838,9 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 277,
-      "toolRuns": 656,
-      "inputTokens": 118150632
+      "requests": 285,
+      "toolRuns": 671,
+      "inputTokens": 119328483
     },
     {
       "name": "기타 실험 · 학습",
@@ -868,9 +868,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 43,
-      "toolRuns": 1056,
-      "inputTokens": 141871233
+      "requests": 49,
+      "toolRuns": 1275,
+      "inputTokens": 180395940
     }
   ],
   "stages": [
@@ -891,8 +891,8 @@
     },
     {
       "name": "검증",
-      "turns": 225,
-      "inputTokens": 901290573
+      "turns": 229,
+      "inputTokens": 932248123
     },
     {
       "name": "수정",
@@ -901,8 +901,8 @@
     },
     {
       "name": "기타",
-      "turns": 745,
-      "inputTokens": 455820537
+      "turns": 754,
+      "inputTokens": 464565545
     }
   ]
 }
