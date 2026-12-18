@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:00:03+09:00",
+  "generatedAt": "2026-12-19T00:00:03+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 155
   },
   "totals": {
-    "sessions": 192,
-    "requests": 2375,
-    "toolRuns": 29717,
-    "patches": 3565,
-    "inputTokens": 4934002986,
-    "cachedInputTokens": 4684673290,
-    "outputTokens": 20444875,
-    "reasoningTokens": 3438707,
-    "cacheHitRate": 0.9494670561190455
+    "sessions": 194,
+    "requests": 2455,
+    "toolRuns": 31101,
+    "patches": 3624,
+    "inputTokens": 5197639241,
+    "cachedInputTokens": 4943966367,
+    "outputTokens": 21425570,
+    "reasoningTokens": 3638959,
+    "cacheHitRate": 0.9511945977321823
   },
   "tools": [
     {
@@ -29,15 +29,15 @@
         "activeDays": 103
       },
       "totals": {
-        "sessions": 78,
-        "requests": 1165,
-        "toolRuns": 12420,
+        "sessions": 79,
+        "requests": 1179,
+        "toolRuns": 12836,
         "patches": 233,
-        "inputTokens": 1721434220,
-        "cachedInputTokens": 1656574368,
-        "outputTokens": 6872910,
-        "reasoningTokens": 1393295,
-        "cacheHitRate": 0.9623222013095568
+        "inputTokens": 1781521305,
+        "cachedInputTokens": 1716017338,
+        "outputTokens": 7009240,
+        "reasoningTokens": 1409521,
+        "cacheHitRate": 0.9632314433646361
       }
     },
     {
@@ -50,15 +50,15 @@
         "activeDays": 35
       },
       "totals": {
-        "sessions": 30,
-        "requests": 619,
-        "toolRuns": 7888,
-        "patches": 1132,
-        "inputTokens": 2083484900,
-        "cachedInputTokens": 2046714806,
-        "outputTokens": 7226262,
-        "reasoningTokens": 1726635,
-        "cacheHitRate": 0.9823516388335716
+        "sessions": 31,
+        "requests": 685,
+        "toolRuns": 8856,
+        "patches": 1191,
+        "inputTokens": 2287034070,
+        "cachedInputTokens": 2246564913,
+        "outputTokens": 8070627,
+        "reasoningTokens": 1910661,
+        "cacheHitRate": 0.9823049610275373
       }
     },
     {
@@ -1773,25 +1773,25 @@
     {
       "date": "2026-12-18",
       "codex": {
-        "requests": 2,
-        "toolRuns": 78,
-        "inputTokens": 5506177,
-        "outputTokens": 20134
+        "requests": 16,
+        "toolRuns": 494,
+        "inputTokens": 65593262,
+        "outputTokens": 156464
       },
       "claude": {
-        "requests": 10,
-        "toolRuns": 143,
-        "inputTokens": 17906872,
-        "outputTokens": 91356
+        "requests": 76,
+        "toolRuns": 1111,
+        "inputTokens": 221456042,
+        "outputTokens": 935721
       }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 498,
-      "codex": 53,
-      "claude": 419,
+      "requests": 578,
+      "codex": 67,
+      "claude": 485,
       "gemini": 26
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:00:02+09:00",
+  "generatedAt": "2026-12-19T00:00:02+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
@@ -8,16 +8,16 @@
     "activeDays": 103
   },
   "totals": {
-    "sessions": 78,
-    "requests": 1165,
-    "toolRuns": 12420,
+    "sessions": 79,
+    "requests": 1179,
+    "toolRuns": 12836,
     "patches": 233,
-    "inputTokens": 1721434220,
-    "cachedInputTokens": 1656574368,
-    "outputTokens": 6872910,
-    "reasoningTokens": 1393295,
+    "inputTokens": 1781521305,
+    "cachedInputTokens": 1716017338,
+    "outputTokens": 7009240,
+    "reasoningTokens": 1409521,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9623222013095568
+    "cacheHitRate": 0.9632314433646361
   },
   "daily": [
     {
@@ -838,11 +838,11 @@
     },
     {
       "date": "2026-12-18",
-      "requests": 2,
-      "toolRuns": 78,
-      "inputTokens": 5506177,
-      "cachedInputTokens": 5414375,
-      "outputTokens": 20134
+      "requests": 16,
+      "toolRuns": 494,
+      "inputTokens": 65593262,
+      "cachedInputTokens": 64857345,
+      "outputTokens": 156464
     }
   ],
   "projects": [
@@ -884,9 +884,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 53,
-      "toolRuns": 1559,
-      "inputTokens": 214265209
+      "requests": 67,
+      "toolRuns": 1975,
+      "inputTokens": 274352294
     }
   ],
   "stages": [
@@ -897,8 +897,8 @@
     },
     {
       "name": "설계",
-      "turns": 65,
-      "inputTokens": 75607550
+      "turns": 66,
+      "inputTokens": 79766612
     },
     {
       "name": "구현·제작",
@@ -907,8 +907,8 @@
     },
     {
       "name": "검증",
-      "turns": 231,
-      "inputTokens": 960611215
+      "turns": 234,
+      "inputTokens": 1003210773
     },
     {
       "name": "수정",
@@ -917,8 +917,8 @@
     },
     {
       "name": "기타",
-      "turns": 755,
-      "inputTokens": 470071722
+      "turns": 759,
+      "inputTokens": 483400187
     }
   ]
 }
