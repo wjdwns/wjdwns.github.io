@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T00:00:06+09:00",
+  "generatedAt": "2026-12-18T12:00:03+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-17",
-    "activeDays": 154
+    "to": "2026-12-18",
+    "activeDays": 155
   },
   "totals": {
-    "sessions": 190,
-    "requests": 2363,
-    "toolRuns": 29496,
-    "patches": 3561,
-    "inputTokens": 4910589937,
-    "cachedInputTokens": 4661768295,
-    "outputTokens": 20333385,
-    "reasoningTokens": 3410908,
-    "cacheHitRate": 0.9493295825568341
+    "sessions": 192,
+    "requests": 2375,
+    "toolRuns": 29717,
+    "patches": 3565,
+    "inputTokens": 4934002986,
+    "cachedInputTokens": 4684673290,
+    "outputTokens": 20444875,
+    "reasoningTokens": 3438707,
+    "cacheHitRate": 0.9494670561190455
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-17",
-        "activeDays": 102
+        "to": "2026-12-18",
+        "activeDays": 103
       },
       "totals": {
-        "sessions": 77,
-        "requests": 1163,
-        "toolRuns": 12342,
+        "sessions": 78,
+        "requests": 1165,
+        "toolRuns": 12420,
         "patches": 233,
-        "inputTokens": 1715928043,
-        "cachedInputTokens": 1651159993,
-        "outputTokens": 6852776,
-        "reasoningTokens": 1391120,
-        "cacheHitRate": 0.9622547983499562
+        "inputTokens": 1721434220,
+        "cachedInputTokens": 1656574368,
+        "outputTokens": 6872910,
+        "reasoningTokens": 1393295,
+        "cacheHitRate": 0.9623222013095568
       }
     },
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-17",
-        "activeDays": 34
+        "to": "2026-12-18",
+        "activeDays": 35
       },
       "totals": {
-        "sessions": 29,
-        "requests": 609,
-        "toolRuns": 7745,
-        "patches": 1128,
-        "inputTokens": 2065578028,
-        "cachedInputTokens": 2029224186,
-        "outputTokens": 7134906,
-        "reasoningTokens": 1701011,
-        "cacheHitRate": 0.9824001603874536
+        "sessions": 30,
+        "requests": 619,
+        "toolRuns": 7888,
+        "patches": 1132,
+        "inputTokens": 2083484900,
+        "cachedInputTokens": 2046714806,
+        "outputTokens": 7226262,
+        "reasoningTokens": 1726635,
+        "cacheHitRate": 0.9823516388335716
       }
     },
     {
@@ -1769,14 +1769,29 @@
         "inputTokens": 79501862,
         "outputTokens": 412251
       }
+    },
+    {
+      "date": "2026-12-18",
+      "codex": {
+        "requests": 2,
+        "toolRuns": 78,
+        "inputTokens": 5506177,
+        "outputTokens": 20134
+      },
+      "claude": {
+        "requests": 10,
+        "toolRuns": 143,
+        "inputTokens": 17906872,
+        "outputTokens": 91356
+      }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 486,
-      "codex": 51,
-      "claude": 409,
+      "requests": 498,
+      "codex": 53,
+      "claude": 419,
       "gemini": 26
     },
     {

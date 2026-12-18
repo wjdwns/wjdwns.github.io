@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T00:00:03+09:00",
+  "generatedAt": "2026-12-18T12:00:02+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-17",
-    "activeDays": 102
+    "to": "2026-12-18",
+    "activeDays": 103
   },
   "totals": {
-    "sessions": 77,
-    "requests": 1163,
-    "toolRuns": 12342,
+    "sessions": 78,
+    "requests": 1165,
+    "toolRuns": 12420,
     "patches": 233,
-    "inputTokens": 1715928043,
-    "cachedInputTokens": 1651159993,
-    "outputTokens": 6852776,
-    "reasoningTokens": 1391120,
+    "inputTokens": 1721434220,
+    "cachedInputTokens": 1656574368,
+    "outputTokens": 6872910,
+    "reasoningTokens": 1393295,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9622547983499562
+    "cacheHitRate": 0.9623222013095568
   },
   "daily": [
     {
@@ -835,6 +835,14 @@
       "inputTokens": 28363092,
       "cachedInputTokens": 27779832,
       "outputTokens": 47264
+    },
+    {
+      "date": "2026-12-18",
+      "requests": 2,
+      "toolRuns": 78,
+      "inputTokens": 5506177,
+      "cachedInputTokens": 5414375,
+      "outputTokens": 20134
     }
   ],
   "projects": [
@@ -876,9 +884,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 51,
-      "toolRuns": 1481,
-      "inputTokens": 208759032
+      "requests": 53,
+      "toolRuns": 1559,
+      "inputTokens": 214265209
     }
   ],
   "stages": [
@@ -909,8 +917,8 @@
     },
     {
       "name": "기타",
-      "turns": 754,
-      "inputTokens": 464565545
+      "turns": 755,
+      "inputTokens": 470071722
     }
   ]
 }
