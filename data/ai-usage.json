@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:00:03+09:00",
+  "generatedAt": "2026-12-21T12:00:04+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-20",
-    "activeDays": 157
+    "to": "2026-12-21",
+    "activeDays": 158
   },
   "totals": {
     "sessions": 194,
-    "requests": 2459,
-    "toolRuns": 31165,
+    "requests": 2464,
+    "toolRuns": 31189,
     "patches": 3628,
-    "inputTokens": 5206452235,
-    "cachedInputTokens": 4952385956,
-    "outputTokens": 21474942,
-    "reasoningTokens": 3654509,
-    "cacheHitRate": 0.9512016498889478
+    "inputTokens": 5212367259,
+    "cachedInputTokens": 4958264360,
+    "outputTokens": 21488688,
+    "reasoningTokens": 3658094,
+    "cacheHitRate": 0.9512500009355155
   },
   "tools": [
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-20",
-        "activeDays": 37
+        "to": "2026-12-21",
+        "activeDays": 38
       },
       "totals": {
         "sessions": 31,
-        "requests": 689,
-        "toolRuns": 8920,
+        "requests": 694,
+        "toolRuns": 8944,
         "patches": 1195,
-        "inputTokens": 2295847064,
-        "cachedInputTokens": 2254984502,
-        "outputTokens": 8119999,
-        "reasoningTokens": 1926211,
-        "cacheHitRate": 0.9822015313472988
+        "inputTokens": 2301762088,
+        "cachedInputTokens": 2260862906,
+        "outputTokens": 8133745,
+        "reasoningTokens": 1929796,
+        "cacheHitRate": 0.9822313599597353
       }
     },
     {
@@ -1802,14 +1802,23 @@
         "inputTokens": 8025174,
         "outputTokens": 41456
       }
+    },
+    {
+      "date": "2026-12-21",
+      "claude": {
+        "requests": 5,
+        "toolRuns": 24,
+        "inputTokens": 5915024,
+        "outputTokens": 13746
+      }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 582,
+      "requests": 587,
       "codex": 67,
-      "claude": 489,
+      "claude": 494,
       "gemini": 26
     },
     {
