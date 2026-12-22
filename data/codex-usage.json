@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:06:35+09:00",
+  "generatedAt": "2026-12-23T00:00:17+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-18",
-    "activeDays": 103
+    "to": "2026-12-23",
+    "activeDays": 105
   },
   "totals": {
-    "sessions": 79,
-    "requests": 1179,
-    "toolRuns": 12836,
+    "sessions": 80,
+    "requests": 1180,
+    "toolRuns": 12844,
     "patches": 233,
-    "inputTokens": 1781521305,
-    "cachedInputTokens": 1716017338,
-    "outputTokens": 7009240,
-    "reasoningTokens": 1409521,
+    "inputTokens": 1781807586,
+    "cachedInputTokens": 1716261988,
+    "outputTokens": 7011998,
+    "reasoningTokens": 1409548,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9632314433646361
+    "cacheHitRate": 0.9632139864511723
   },
   "daily": [
     {
@@ -843,6 +843,22 @@
       "inputTokens": 65593262,
       "cachedInputTokens": 64857345,
       "outputTokens": 156464
+    },
+    {
+      "date": "2026-12-22",
+      "requests": 1,
+      "toolRuns": 7,
+      "inputTokens": 184862,
+      "cachedInputTokens": 148720,
+      "outputTokens": 909
+    },
+    {
+      "date": "2026-12-23",
+      "requests": 0,
+      "toolRuns": 1,
+      "inputTokens": 101419,
+      "cachedInputTokens": 95930,
+      "outputTokens": 1849
     }
   ],
   "projects": [
@@ -884,9 +900,9 @@
     },
     {
       "name": "ProjectJ (UE5)",
-      "requests": 67,
-      "toolRuns": 1975,
-      "inputTokens": 274352294
+      "requests": 68,
+      "toolRuns": 1983,
+      "inputTokens": 274638575
     }
   ],
   "stages": [
@@ -907,8 +923,8 @@
     },
     {
       "name": "검증",
-      "turns": 234,
-      "inputTokens": 1003210773
+      "turns": 235,
+      "inputTokens": 1003497054
     },
     {
       "name": "수정",
