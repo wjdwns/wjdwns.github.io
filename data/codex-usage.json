@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T12:00:01+09:00",
+  "generatedAt": "2026-12-24T00:00:03+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
@@ -8,16 +8,16 @@
     "activeDays": 105
   },
   "totals": {
-    "sessions": 81,
-    "requests": 1186,
-    "toolRuns": 13168,
+    "sessions": 82,
+    "requests": 1201,
+    "toolRuns": 13634,
     "patches": 233,
-    "inputTokens": 1826743915,
-    "cachedInputTokens": 1760673688,
-    "outputTokens": 7112159,
-    "reasoningTokens": 1415994,
+    "inputTokens": 1887797563,
+    "cachedInputTokens": 1820278382,
+    "outputTokens": 7280170,
+    "reasoningTokens": 1428617,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9638316972305339
+    "cacheHitRate": 0.9642338869784842
   },
   "daily": [
     {
@@ -854,11 +854,11 @@
     },
     {
       "date": "2026-12-23",
-      "requests": 6,
-      "toolRuns": 325,
-      "inputTokens": 45037748,
-      "cachedInputTokens": 44507630,
-      "outputTokens": 102010
+      "requests": 21,
+      "toolRuns": 791,
+      "inputTokens": 106091396,
+      "cachedInputTokens": 104112324,
+      "outputTokens": 270021
     }
   ],
   "projects": [
@@ -887,6 +887,12 @@
       "inputTokens": 403632934
     },
     {
+      "name": "ProjectJ (UE5)",
+      "requests": 89,
+      "toolRuns": 2773,
+      "inputTokens": 380628552
+    },
+    {
       "name": "C++ FPS·TPS 학습",
       "requests": 85,
       "toolRuns": 101,
@@ -897,12 +903,6 @@
       "requests": 83,
       "toolRuns": 1085,
       "inputTokens": 75283166
-    },
-    {
-      "name": "ProjectJ (UE5)",
-      "requests": 74,
-      "toolRuns": 2307,
-      "inputTokens": 319574904
     }
   ],
   "stages": [
@@ -923,18 +923,18 @@
     },
     {
       "name": "검증",
-      "turns": 237,
-      "inputTokens": 1033708071
+      "turns": 239,
+      "inputTokens": 1043602438
     },
     {
       "name": "수정",
-      "turns": 20,
-      "inputTokens": 23983000
+      "turns": 21,
+      "inputTokens": 25800222
     },
     {
       "name": "기타",
-      "turns": 763,
-      "inputTokens": 498125499
+      "turns": 774,
+      "inputTokens": 547467558
     }
   ]
 }
