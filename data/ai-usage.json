@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:01:34+09:00",
+  "generatedAt": "2026-12-27T00:00:04+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-24",
-    "activeDays": 161
+    "to": "2026-12-26",
+    "activeDays": 162
   },
   "totals": {
     "sessions": 201,
-    "requests": 2710,
-    "toolRuns": 35702,
-    "patches": 3722,
-    "inputTokens": 5902069459,
-    "cachedInputTokens": 5624314831,
-    "outputTokens": 25922737,
-    "reasoningTokens": 4626448,
-    "cacheHitRate": 0.9529394511654797
+    "requests": 2721,
+    "toolRuns": 36331,
+    "patches": 3724,
+    "inputTokens": 5981716732,
+    "cachedInputTokens": 5700934668,
+    "outputTokens": 26528203,
+    "reasoningTokens": 4793486,
+    "cacheHitRate": 0.9530599530904033
   },
   "tools": [
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-24",
-        "activeDays": 41
+        "to": "2026-12-26",
+        "activeDays": 42
       },
       "totals": {
         "sessions": 35,
-        "requests": 915,
-        "toolRuns": 12515,
-        "patches": 1289,
-        "inputTokens": 2864381898,
-        "cachedInputTokens": 2802690195,
-        "outputTokens": 12244697,
-        "reasoningTokens": 2874572,
-        "cacheHitRate": 0.9784624728137421
+        "requests": 926,
+        "toolRuns": 13144,
+        "patches": 1291,
+        "inputTokens": 2944029171,
+        "cachedInputTokens": 2879310032,
+        "outputTokens": 12850163,
+        "reasoningTokens": 3041610,
+        "cacheHitRate": 0.9780168146302651
       }
     },
     {
@@ -1856,14 +1856,23 @@
         "inputTokens": 157681019,
         "outputTokens": 1042283
       }
+    },
+    {
+      "date": "2026-12-26",
+      "claude": {
+        "requests": 11,
+        "toolRuns": 629,
+        "inputTokens": 79647273,
+        "outputTokens": 605466
+      }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 833,
+      "requests": 844,
       "codex": 92,
-      "claude": 715,
+      "claude": 726,
       "gemini": 26
     },
     {
