@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T14:20:38+09:00",
+  "generatedAt": "2026-12-28T00:00:28+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -9,14 +9,14 @@
   },
   "totals": {
     "sessions": 201,
-    "requests": 2722,
-    "toolRuns": 36368,
+    "requests": 2734,
+    "toolRuns": 36712,
     "patches": 3724,
-    "inputTokens": 5985432051,
-    "cachedInputTokens": 5704563670,
-    "outputTokens": 26547391,
-    "reasoningTokens": 4795317,
-    "cacheHitRate": 0.9530746688615278
+    "inputTokens": 6029700235,
+    "cachedInputTokens": 5747167972,
+    "outputTokens": 26846339,
+    "reasoningTokens": 4869672,
+    "cacheHitRate": 0.9531432323351643
   },
   "tools": [
     {
@@ -51,14 +51,14 @@
       },
       "totals": {
         "sessions": 35,
-        "requests": 927,
-        "toolRuns": 13181,
+        "requests": 939,
+        "toolRuns": 13525,
         "patches": 1291,
-        "inputTokens": 2947744490,
-        "cachedInputTokens": 2882939034,
-        "outputTokens": 12869351,
-        "reasoningTokens": 3043441,
-        "cacheHitRate": 0.9780152397129915
+        "inputTokens": 2992012674,
+        "cachedInputTokens": 2925543336,
+        "outputTokens": 13168299,
+        "reasoningTokens": 3117796,
+        "cacheHitRate": 0.9777844062701988
       }
     },
     {
@@ -1869,19 +1869,19 @@
     {
       "date": "2026-12-27",
       "claude": {
-        "requests": 1,
-        "toolRuns": 37,
-        "inputTokens": 3715319,
-        "outputTokens": 19188
+        "requests": 13,
+        "toolRuns": 381,
+        "inputTokens": 47983503,
+        "outputTokens": 318136
       }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 845,
+      "requests": 854,
       "codex": 92,
-      "claude": 727,
+      "claude": 736,
       "gemini": 26
     },
     {
@@ -1900,9 +1900,9 @@
     },
     {
       "name": "포트폴리오 · 지원서",
-      "requests": 364,
+      "requests": 367,
       "codex": 285,
-      "claude": 77,
+      "claude": 80,
       "gemini": 2
     },
     {
