@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T17:45:44+09:00",
+  "generatedAt": "2026-12-30T00:53:20+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-29",
-    "activeDays": 165
+    "to": "2026-12-30",
+    "activeDays": 166
   },
   "totals": {
-    "sessions": 201,
-    "requests": 2746,
-    "toolRuns": 37162,
+    "sessions": 205,
+    "requests": 2775,
+    "toolRuns": 37562,
     "patches": 3724,
-    "inputTokens": 6090413630,
-    "cachedInputTokens": 5805346002,
-    "outputTokens": 27328630,
-    "reasoningTokens": 4995718,
-    "cacheHitRate": 0.9531940447204076
+    "inputTokens": 6128421923,
+    "cachedInputTokens": 5842138369,
+    "outputTokens": 27613769,
+    "reasoningTokens": 5062701,
+    "cacheHitRate": 0.9532859261981332
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-24",
-        "activeDays": 106
+        "to": "2026-12-30",
+        "activeDays": 108
       },
       "totals": {
-        "sessions": 82,
-        "requests": 1204,
-        "toolRuns": 13778,
+        "sessions": 85,
+        "requests": 1229,
+        "toolRuns": 14070,
         "patches": 233,
-        "inputTokens": 1908603695,
-        "cachedInputTokens": 1840240520,
-        "outputTokens": 7332337,
-        "reasoningTokens": 1433099,
-        "cacheHitRate": 0.9641815767311506
+        "inputTokens": 1940408899,
+        "cachedInputTokens": 1871113757,
+        "outputTokens": 7487418,
+        "reasoningTokens": 1465615,
+        "cacheHitRate": 0.9642883816726919
       }
     },
     {
@@ -50,15 +50,15 @@
         "activeDays": 45
       },
       "totals": {
-        "sessions": 35,
-        "requests": 951,
-        "toolRuns": 13975,
+        "sessions": 36,
+        "requests": 955,
+        "toolRuns": 14083,
         "patches": 1291,
-        "inputTokens": 3052726069,
-        "cachedInputTokens": 2983721366,
-        "outputTokens": 13650590,
-        "reasoningTokens": 3243842,
-        "cacheHitRate": 0.9773957107711914
+        "inputTokens": 3058929158,
+        "cachedInputTokens": 2989640496,
+        "outputTokens": 13780648,
+        "reasoningTokens": 3278309,
+        "cacheHitRate": 0.977348719626674
       }
     },
     {
@@ -1886,27 +1886,42 @@
     },
     {
       "date": "2026-12-29",
+      "codex": {
+        "requests": 14,
+        "toolRuns": 267,
+        "inputTokens": 27170877,
+        "outputTokens": 138463
+      },
       "claude": {
-        "requests": 1,
-        "toolRuns": 3,
-        "inputTokens": 258034,
-        "outputTokens": 2365
+        "requests": 5,
+        "toolRuns": 111,
+        "inputTokens": 6461123,
+        "outputTokens": 132423
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "codex": {
+        "requests": 11,
+        "toolRuns": 25,
+        "inputTokens": 4634327,
+        "outputTokens": 16618
       }
     }
   ],
   "projects": [
     {
       "name": "ProjectJ (UE5)",
-      "requests": 866,
+      "requests": 868,
       "codex": 92,
-      "claude": 748,
+      "claude": 750,
       "gemini": 26
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 424,
-      "codex": 197,
-      "claude": 123,
+      "requests": 451,
+      "codex": 222,
+      "claude": 125,
       "gemini": 104
     },
     {

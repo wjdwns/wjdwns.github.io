@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T17:45:39+09:00",
+  "generatedAt": "2026-12-30T00:53:15+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-24",
-    "activeDays": 106
+    "to": "2026-12-30",
+    "activeDays": 108
   },
   "totals": {
-    "sessions": 82,
-    "requests": 1204,
-    "toolRuns": 13778,
+    "sessions": 85,
+    "requests": 1229,
+    "toolRuns": 14070,
     "patches": 233,
-    "inputTokens": 1908603695,
-    "cachedInputTokens": 1840240520,
-    "outputTokens": 7332337,
-    "reasoningTokens": 1433099,
+    "inputTokens": 1940408899,
+    "cachedInputTokens": 1871113757,
+    "outputTokens": 7487418,
+    "reasoningTokens": 1465615,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9641815767311506
+    "cacheHitRate": 0.9642883816726919
   },
   "daily": [
     {
@@ -867,6 +867,22 @@
       "inputTokens": 20806132,
       "cachedInputTokens": 19962138,
       "outputTokens": 52167
+    },
+    {
+      "date": "2026-12-29",
+      "requests": 14,
+      "toolRuns": 267,
+      "inputTokens": 27170877,
+      "cachedInputTokens": 26736498,
+      "outputTokens": 138463
+    },
+    {
+      "date": "2026-12-30",
+      "requests": 11,
+      "toolRuns": 25,
+      "inputTokens": 4634327,
+      "cachedInputTokens": 4136739,
+      "outputTokens": 16618
     }
   ],
   "projects": [
@@ -884,9 +900,9 @@
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 197,
-      "toolRuns": 1085,
-      "inputTokens": 128047000
+      "requests": 222,
+      "toolRuns": 1377,
+      "inputTokens": 159852204
     },
     {
       "name": "Orbit · Ourbit (Flutter)",
@@ -926,13 +942,13 @@
     },
     {
       "name": "구현·제작",
-      "turns": 100,
-      "inputTokens": 187442293
+      "turns": 101,
+      "inputTokens": 190392413
     },
     {
       "name": "검증",
-      "turns": 239,
-      "inputTokens": 1043602438
+      "turns": 246,
+      "inputTokens": 1072457522
     },
     {
       "name": "수정",
@@ -941,7 +957,7 @@
     },
     {
       "name": "기타",
-      "turns": 777,
+      "turns": 779,
       "inputTokens": 568273690
     }
   ]
