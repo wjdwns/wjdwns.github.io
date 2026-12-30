@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T00:53:20+09:00",
+  "generatedAt": "2026-12-30T14:15:52+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
@@ -8,15 +8,15 @@
     "activeDays": 166
   },
   "totals": {
-    "sessions": 205,
-    "requests": 2775,
-    "toolRuns": 37562,
-    "patches": 3724,
-    "inputTokens": 6128421923,
-    "cachedInputTokens": 5842138369,
-    "outputTokens": 27613769,
-    "reasoningTokens": 5062701,
-    "cacheHitRate": 0.9532859261981332
+    "sessions": 224,
+    "requests": 2807,
+    "toolRuns": 38739,
+    "patches": 3725,
+    "inputTokens": 6230149833,
+    "cachedInputTokens": 5938831914,
+    "outputTokens": 28982364,
+    "reasoningTokens": 5326969,
+    "cacheHitRate": 0.9532406239321981
   },
   "tools": [
     {
@@ -29,15 +29,15 @@
         "activeDays": 108
       },
       "totals": {
-        "sessions": 85,
-        "requests": 1229,
-        "toolRuns": 14070,
+        "sessions": 86,
+        "requests": 1239,
+        "toolRuns": 14245,
         "patches": 233,
-        "inputTokens": 1940408899,
-        "cachedInputTokens": 1871113757,
-        "outputTokens": 7487418,
-        "reasoningTokens": 1465615,
-        "cacheHitRate": 0.9642883816726919
+        "inputTokens": 1969216897,
+        "cachedInputTokens": 1899085053,
+        "outputTokens": 7571523,
+        "reasoningTokens": 1486205,
+        "cacheHitRate": 0.9643859220856563
       }
     },
     {
@@ -46,19 +46,19 @@
       "detail": "Claude Code",
       "range": {
         "from": "2026-11-05",
-        "to": "2026-12-29",
-        "activeDays": 45
+        "to": "2026-12-30",
+        "activeDays": 46
       },
       "totals": {
-        "sessions": 36,
-        "requests": 955,
-        "toolRuns": 14083,
-        "patches": 1291,
-        "inputTokens": 3058929158,
-        "cachedInputTokens": 2989640496,
-        "outputTokens": 13780648,
-        "reasoningTokens": 3278309,
-        "cacheHitRate": 0.977348719626674
+        "sessions": 37,
+        "requests": 960,
+        "toolRuns": 14671,
+        "patches": 1292,
+        "inputTokens": 3123487373,
+        "cachedInputTokens": 3051337317,
+        "outputTokens": 14882476,
+        "reasoningTokens": 3521987,
+        "cacheHitRate": 0.976900801128995
       }
     },
     {
@@ -67,19 +67,19 @@
       "detail": "Gemini CLI · Antigravity",
       "range": {
         "from": "2026-03-28",
-        "to": "2026-12-15",
-        "activeDays": 68
+        "to": "2026-12-30",
+        "activeDays": 69
       },
       "totals": {
-        "sessions": 84,
-        "requests": 591,
-        "toolRuns": 9409,
+        "sessions": 101,
+        "requests": 608,
+        "toolRuns": 9823,
         "patches": 2200,
-        "inputTokens": 1129083866,
-        "cachedInputTokens": 981384116,
-        "outputTokens": 6345703,
+        "inputTokens": 1137445563,
+        "cachedInputTokens": 988409544,
+        "outputTokens": 6528365,
         "reasoningTokens": 318777,
-        "cacheHitRate": 0.8691862009123775
+        "cacheHitRate": 0.8689730534383385
       }
     }
   ],
@@ -1902,10 +1902,22 @@
     {
       "date": "2026-12-30",
       "codex": {
-        "requests": 11,
-        "toolRuns": 25,
-        "inputTokens": 4634327,
-        "outputTokens": 16618
+        "requests": 21,
+        "toolRuns": 200,
+        "inputTokens": 33442325,
+        "outputTokens": 100723
+      },
+      "claude": {
+        "requests": 5,
+        "toolRuns": 588,
+        "inputTokens": 64558215,
+        "outputTokens": 1101828
+      },
+      "gemini": {
+        "requests": 17,
+        "toolRuns": 414,
+        "inputTokens": 8361697,
+        "outputTokens": 182662
       }
     }
   ],
@@ -1919,10 +1931,10 @@
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 451,
-      "codex": 222,
-      "claude": 125,
-      "gemini": 104
+      "requests": 483,
+      "codex": 232,
+      "claude": 130,
+      "gemini": 121
     },
     {
       "name": "NoWayOut (UE5)",
