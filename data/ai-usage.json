@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:00:03+09:00",
+  "generatedAt": "2026-12-31T17:45:32+09:00",
   "source": "local-ai-sessions",
   "range": {
     "from": "2026-03-28",
-    "to": "2026-12-30",
-    "activeDays": 166
+    "to": "2026-12-31",
+    "activeDays": 167
   },
   "totals": {
     "sessions": 232,
-    "requests": 2854,
-    "toolRuns": 39171,
+    "requests": 2863,
+    "toolRuns": 39197,
     "patches": 3726,
-    "inputTokens": 6286955071,
-    "cachedInputTokens": 5994336672,
-    "outputTokens": 29239189,
-    "reasoningTokens": 5372739,
-    "cacheHitRate": 0.9534562605115839
+    "inputTokens": 6290513509,
+    "cachedInputTokens": 5997575418,
+    "outputTokens": 29254333,
+    "reasoningTokens": 5373952,
+    "cacheHitRate": 0.9534317682362679
   },
   "tools": [
     {
@@ -25,19 +25,19 @@
       "detail": "Codex CLI · 앱",
       "range": {
         "from": "2026-06-18",
-        "to": "2026-12-30",
-        "activeDays": 108
+        "to": "2026-12-31",
+        "activeDays": 109
       },
       "totals": {
         "sessions": 91,
-        "requests": 1279,
-        "toolRuns": 14608,
+        "requests": 1288,
+        "toolRuns": 14634,
         "patches": 233,
-        "inputTokens": 2019789094,
-        "cachedInputTokens": 1948706313,
-        "outputTokens": 7729093,
-        "reasoningTokens": 1517831,
-        "cacheHitRate": 0.9648068299748924
+        "inputTokens": 2023347532,
+        "cachedInputTokens": 1951945059,
+        "outputTokens": 7744237,
+        "reasoningTokens": 1519044,
+        "cacheHitRate": 0.9647107222705229
       }
     },
     {
@@ -1919,6 +1919,15 @@
         "inputTokens": 8361697,
         "outputTokens": 182662
       }
+    },
+    {
+      "date": "2026-12-31",
+      "codex": {
+        "requests": 9,
+        "toolRuns": 26,
+        "inputTokens": 3558438,
+        "outputTokens": 15144
+      }
     }
   ],
   "projects": [
@@ -1931,8 +1940,8 @@
     },
     {
       "name": "기타 실험 · 학습",
-      "requests": 525,
-      "codex": 272,
+      "requests": 534,
+      "codex": 281,
       "claude": 132,
       "gemini": 121
     },
