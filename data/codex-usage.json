@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:18:29+09:00",
+  "generatedAt": "2027-01-02T00:00:03+09:00",
   "source": "codex-local-sessions",
   "range": {
     "from": "2026-06-18",
-    "to": "2026-12-31",
-    "activeDays": 109
+    "to": "2027-01-01",
+    "activeDays": 110
   },
   "totals": {
     "sessions": 93,
-    "requests": 1300,
-    "toolRuns": 14852,
+    "requests": 1306,
+    "toolRuns": 14949,
     "patches": 233,
-    "inputTokens": 2049085977,
-    "cachedInputTokens": 1977195737,
-    "outputTokens": 7832538,
-    "reasoningTokens": 1536507,
+    "inputTokens": 2065449543,
+    "cachedInputTokens": 1993266670,
+    "outputTokens": 7870094,
+    "reasoningTokens": 1538214,
     "guardianReviews": 244,
-    "cacheHitRate": 0.9649159474971117
+    "cacheHitRate": 0.9650522215637586
   },
   "daily": [
     {
@@ -891,14 +891,22 @@
       "inputTokens": 29296883,
       "cachedInputTokens": 28489424,
       "outputTokens": 103445
+    },
+    {
+      "date": "2027-01-01",
+      "requests": 6,
+      "toolRuns": 97,
+      "inputTokens": 16363566,
+      "cachedInputTokens": 16070933,
+      "outputTokens": 37556
     }
   ],
   "projects": [
     {
       "name": "기타 실험 · 학습",
-      "requests": 293,
-      "toolRuns": 2159,
-      "inputTokens": 268529282
+      "requests": 299,
+      "toolRuns": 2256,
+      "inputTokens": 284892848
     },
     {
       "name": "NoWayOut (UE5)",
@@ -955,8 +963,8 @@
     },
     {
       "name": "검증",
-      "turns": 260,
-      "inputTokens": 1159834789
+      "turns": 261,
+      "inputTokens": 1176198355
     },
     {
       "name": "수정",
